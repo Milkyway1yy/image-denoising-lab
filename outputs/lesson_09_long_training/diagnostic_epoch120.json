@@ -1,0 +1,14 @@
+{
+  "fixed": {
+    "all_state_finite": true,
+    "min_running_var": 0.004716129042208195,
+    "max_running_var": 12.595516204833984,
+    "val25": 27.61090868730321
+  },
+  "mixed": {
+    "all_state_finite": true,
+    "min_running_var": 0.005651181563735008,
+    "max_running_var": 49.173458099365234,
+    "val25": 23.17736435306182
+  }
+}

@@ -1,0 +1,695 @@
+{
+  "dataset": "BSD68",
+  "count": 68,
+  "source": "https://github.com/cszn/DnCNN/tree/master/testsets/BSD68",
+  "source_listing_sha256": "0490bdd95b2025afe22a91bf06011bd0d02fb7fc9a94fd005f4ca2c4b0f9d785",
+  "records": [
+    {
+      "path": "data/raw/bsd68/test001.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test001.png",
+      "git_blob_sha1": "5cfe1a801bacad1afa46f38177fda0d069e5aeca",
+      "sha256": "94ddd662377347ca7b07d5a11c2a83feff658723cf31f79bfa75f65713e94ee4",
+      "gray_pixels_sha256": "f6145361f1e48ee36e98e874250990ba83a83390e863b2d128f4a719a1a1bb93",
+      "width": 321,
+      "height": 481,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test002.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test002.png",
+      "git_blob_sha1": "9e2e31b25953258ff9c21f7ecac8cf18a5823811",
+      "sha256": "7dabadb169c463d7bd7da110c36d486846c8c787883b6fc979257d44e09b3a29",
+      "gray_pixels_sha256": "b6a91b5bf9cd37a04d5e6e6ce7aa6aa9b19ef562c443bd3d22796b008ffeb35f",
+      "width": 321,
+      "height": 481,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test003.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test003.png",
+      "git_blob_sha1": "8472721a389d1cd4e2d7b8c3f39e221db950c32f",
+      "sha256": "d27b8117a1b175b594f80de162e81776c8587e2e512fa4d07fbaeacb67c97949",
+      "gray_pixels_sha256": "65da69fdb92e92034e817e9be99fcd352d2077ebd5007a83a82d67f2b6a688ee",
+      "width": 321,
+      "height": 481,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test004.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test004.png",
+      "git_blob_sha1": "817f8d0db4f97a28653fce065cb33421aa21a4bc",
+      "sha256": "3ceebbbf583e355fefcdb9e653bff65451b20a512f1c4ca12a0518f4569b481c",
+      "gray_pixels_sha256": "22736458b3055dadbf6d863e856aa51594ddaece02995829108795b8e6d48e93",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test005.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test005.png",
+      "git_blob_sha1": "57274ee80dabe13cdbf81435ea150b7996c11fa6",
+      "sha256": "d187d8b58e5d19b4aa6e055b849064fb974cad7b18083c25f6580a1ba17d6bb3",
+      "gray_pixels_sha256": "83c53e1115ed257ffba65befeec3beed2ce504faf874635b060f23c2a8965c80",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test006.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test006.png",
+      "git_blob_sha1": "906c8efa098edf16aae7feb0aa75b24c030dc0d9",
+      "sha256": "c184fc29e6668cbb15ae42c52cb68a36b4179d19ba5dbc4393f395ccc8f14aec",
+      "gray_pixels_sha256": "13d0f2c378d7347846486201480429d6adaa81c390075e08ace9f0863b5a382a",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test007.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test007.png",
+      "git_blob_sha1": "86eb84789ab903f3af0b880faa6c1ede0c16fce7",
+      "sha256": "d13c69290e9783d2b5c1ed2acd3e51ba5ac3b6c8731fe26141d250a5e3f042e9",
+      "gray_pixels_sha256": "f386bb1bce8ba53fc14af09dafad9d088ee60e66e3b329ea055768385853756e",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test008.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test008.png",
+      "git_blob_sha1": "bb94432641753fe11e70ee65bb445bbd3a85b977",
+      "sha256": "be55c170e63f28a2e7899687e083b42e6a8c9e465913dfaf4d2b444567856933",
+      "gray_pixels_sha256": "bcf90232860c292cd268ef17744c8928abeeaff7534653c2a740efccf59a7453",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test009.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test009.png",
+      "git_blob_sha1": "6480cbd5018684023b32dec816714a55d68eb217",
+      "sha256": "ba0ad02a3f761ffab2fc23a26705944fc1983d0b51ecff3600d137bec465a98b",
+      "gray_pixels_sha256": "8f42764dfa2afd6c8a5a235065cf38502df39298ae990cb179e84b3ef16dac35",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test010.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test010.png",
+      "git_blob_sha1": "a10df5ba336bb0c71ad53989fcd5f7cd5c250928",
+      "sha256": "fbe5bd8cfdfc8232db92e4f31a7cb1acc2f7540a64cbd3bd4aa7d32f67669c15",
+      "gray_pixels_sha256": "0ff47feb7943f8634dbb3a9e216eac485eff5c943475bea0f2e9c50183e025c4",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test011.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test011.png",
+      "git_blob_sha1": "5743cae8f03fb95e1605b8172c1d6ad2fc2e84c9",
+      "sha256": "ddbb6e31f8279db81d04215c2868de748c66e31a30f48f066b44c6837ace5c20",
+      "gray_pixels_sha256": "20af7a5ec57461a3cbf2fdefe2a59aa70774b377a7739f02e087c0f121d9d7af",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test012.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test012.png",
+      "git_blob_sha1": "ed730e858a1aac952ab7f16b5b65bb4c05efe5d9",
+      "sha256": "3a6330f054a1c16e8307446c303648bc87828ba6282af6586482349fc50d19ef",
+      "gray_pixels_sha256": "7d70c8db3594ff3933d1b3adae5de64dac78be8434900e2d04969d028e243913",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test013.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test013.png",
+      "git_blob_sha1": "5ee3db53cc7ac27c1a492ee164795bd7f9eef7ea",
+      "sha256": "28f32a8b20cb9469ad6df196c0b4f92eb73a3c6483904d8a56cb2331a26d1494",
+      "gray_pixels_sha256": "f1a3a0505e19412bc9c4f3b249a282bb83c1d4b28d6f5228d97eb5f13c19b781",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test014.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test014.png",
+      "git_blob_sha1": "21f064792c967a6167c7acbbecb4c268ffaac9cb",
+      "sha256": "61c904019033176fb7a41b6a6f6727ffcb11e702b0a4dc14d8b583b41c9d8926",
+      "gray_pixels_sha256": "77c0f8253caa433eb89f1baf8341da10dad25530db40645fd1ea27693ea4b815",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test015.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test015.png",
+      "git_blob_sha1": "83a93a70ecdf01100553a8db18bd72ed74338c92",
+      "sha256": "38dc56d13f8606ad8a07c88192885f9f2d7015e46006ae250a7c41fa8fa1b136",
+      "gray_pixels_sha256": "58b7c1d7e07c2773bda12fbb76f2c23fdc3eaacfa65c8173642c683129f26c42",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test016.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test016.png",
+      "git_blob_sha1": "be5e85c056a7365bd1041a9d41e54ce812512bc7",
+      "sha256": "ed5cbdb3402a36eb7032b54fa11bc1845d9bd08a6c95ed621773e0ac56b398f6",
+      "gray_pixels_sha256": "83c89a896d710b2a7a72f0415cc5e6c709ca972cc3cc651e9f563e18572c1397",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test017.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test017.png",
+      "git_blob_sha1": "30cbe95c306f121794dadcb02fac28f5ddeebe86",
+      "sha256": "f0c1604265e5cacfea684562bed7a0d610d72ffa668c0694bf9143271a84242b",
+      "gray_pixels_sha256": "a5ce2e7ea21bc9a7361ae87b3029850dc77f18fa13e19632d1f75499b4d8fcc3",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test018.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test018.png",
+      "git_blob_sha1": "310e1a67b8074e696b55e083bb7b95c07f8657fe",
+      "sha256": "3540e6c59c0c62f5e673ca4955b8ca8ffe2853cbe51ac82d89f5741755ce464b",
+      "gray_pixels_sha256": "36e5248f9f41aac61515a33dacbcbdc8ca22270745452ed03421ce80969d44e1",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test019.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test019.png",
+      "git_blob_sha1": "40568fa8643579c62d6b38c2f4cbbca72588ca21",
+      "sha256": "8bbfcc1d035e25c6bb541215a653ffea2a5b729b367aa2c68b33084c6c3e00b6",
+      "gray_pixels_sha256": "ab878ebc87a5f95d46423f6d9f77c27b309405e181fcfb29a8bc6ced3f29e4fe",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test020.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test020.png",
+      "git_blob_sha1": "3b1215fd7157ac9fb0535963671cfdbda7d25dbe",
+      "sha256": "3775d6efddca1dcca090742ad1448f0fa48a25bc24ce4eca7ed765532c9c3f39",
+      "gray_pixels_sha256": "87aacdd42dfd72b33f9402183f051d751530bf87dac84c0d50f40b4970a58b48",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test021.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test021.png",
+      "git_blob_sha1": "a5104bbf79ba75fc7a2ba0e08dbd00b9220effef",
+      "sha256": "0a757d926afa75d83c7bffce2de33e05d6ca12cdef6a4d4187deca751edbf107",
+      "gray_pixels_sha256": "c0cad5e941eec2e070bdac17a6c7856ff9b64fea26758a8e250b54ad5ac0afa6",
+      "width": 321,
+      "height": 481,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test022.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test022.png",
+      "git_blob_sha1": "993598102e9633fb3f5491b38bfb73e0e0d5562a",
+      "sha256": "b797e008601c61ff11dfa936be139ec52a5333d41949cb7ceecd5afb3826bef6",
+      "gray_pixels_sha256": "d110dbfd8cbc26726dbc5536376582da37b2fd355de1a3b0cf2630cc428e9945",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test023.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test023.png",
+      "git_blob_sha1": "496931740d815d5f6fbf990f97a8259e6c7de967",
+      "sha256": "6b09da52d43e5ae5d60780439ad3a753e9769efd26045187e9dd63e02d3b46dc",
+      "gray_pixels_sha256": "3a60706111bfa6e5b675fc74be13495119dc9ecf07e7a0cf24b6dca253e66881",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test024.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test024.png",
+      "git_blob_sha1": "bcc52f54ee5c73c7002143492cabc0ad45768849",
+      "sha256": "67ab076e3b3f1d39182627d2405897a879b09b40ebe6b33e1bf4532e5f746fc5",
+      "gray_pixels_sha256": "37dc8eb66e7e06ce37420fbce262144de740f919ad8c00ab83c2356311e746fa",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test025.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test025.png",
+      "git_blob_sha1": "679a0f644dd641b523454769b310b07d086a1054",
+      "sha256": "792b825650b4c4e553144dd69de37b519859e023535f5bba317abf5dbbac2957",
+      "gray_pixels_sha256": "6ce477b98cde413d885e96fd285cdeae257d0e3c7f239035d607c456ec3b74b2",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test026.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test026.png",
+      "git_blob_sha1": "c40c16ee42794215b8a1c0f54508f45c9132bf6c",
+      "sha256": "86a6acba42db469bcb716a299cbca5839757798fe8c61db85e62e9278261df1b",
+      "gray_pixels_sha256": "d7520784bbbac0382116b7c41707025833e1391cfe8f106b6277f3bf33e2a1a3",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test027.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test027.png",
+      "git_blob_sha1": "7af73cb06cdef88d6068ea7f6717963fa66b1229",
+      "sha256": "cc4e573ee4979d06fb04050eb1f9e68f7eebbe43cdd9b75e4627ec2b0c795c18",
+      "gray_pixels_sha256": "ec350b974de4e7db5ad478082c4aa35fd13b3e5c76478db74a8e6347b4d72ee5",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test028.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test028.png",
+      "git_blob_sha1": "32205c1116257f68547adf5150d4dcb475ac83a7",
+      "sha256": "549b2639e72f6825fda7c2cc456cce4ea97ffcbd1f2bca5f6cded351da769d6f",
+      "gray_pixels_sha256": "f2290c8c8f596e0761185059fad280ee4b0d0291f2f5693191ac8941df5dfd20",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test029.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test029.png",
+      "git_blob_sha1": "412b2820a08ef142476434140e5c7a8870b27206",
+      "sha256": "49351b50363c087dd1687ad10e7d98804eb81546eb378250cf7549c74c863836",
+      "gray_pixels_sha256": "cc8300125d5fed45a0225c70036bea1f0612cc50728a3e1fe483b6e73e07dca3",
+      "width": 321,
+      "height": 481,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test030.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test030.png",
+      "git_blob_sha1": "7d1ad1f4b9a2bcfbcf55bcdd8de7b03465dd03e9",
+      "sha256": "bd70a77c744cb56045489afac9efac6749fbf6f1e22abc2cddcbfe947579ae1e",
+      "gray_pixels_sha256": "7c72765ae1cc7fe98f62fe7c98185a11d0ac694bc2c441fa3bc94d8c18ef3a94",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test031.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test031.png",
+      "git_blob_sha1": "34d72585dc712eb8f8170cd6140624a76809d080",
+      "sha256": "671fba87a6c54610728ef8130c36f255c198b70055064cfc5cdc961e08e6c132",
+      "gray_pixels_sha256": "b13aca3efd111aea7aff347795dab8d78c7ca0e4e2e3bc960ec93053484d8e3a",
+      "width": 321,
+      "height": 481,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test032.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test032.png",
+      "git_blob_sha1": "3c6d60085dc5fc60c99f44bea0c545eb96230eee",
+      "sha256": "cc734bc7d9ed080286e4dca3a4f9d242870c76881989c2e0dd3fd83d8dc13468",
+      "gray_pixels_sha256": "2f4a2c13400fb3dd0923be7b28848f425b6e7a2acf5be7d73ba34b1edac609de",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test033.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test033.png",
+      "git_blob_sha1": "b44d2461ea4d164d6dbe238c1ba67ce077af6a2a",
+      "sha256": "790f437a438f4254762ec4d4a4aefa6c16334fedb5137848154d45ce765ab80b",
+      "gray_pixels_sha256": "9fd82ed1d95a3d354f60b258fccc0499849144a3d951d004d058315dd2bcb707",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test034.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test034.png",
+      "git_blob_sha1": "2f9c7da39aa1af61b259ad6f3ef48bd3df5d3ca8",
+      "sha256": "7a7b04301e6b260473baa3fdbbbb04d2b07c6e0bae541d43484402f5202cef5b",
+      "gray_pixels_sha256": "758be3edf170adc3934f0e5b26ae8e68fead80fceb8b04deb7c9ec0a95a3ece4",
+      "width": 321,
+      "height": 481,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test035.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test035.png",
+      "git_blob_sha1": "062be110a52f699a9246d13d58be4339e57e4314",
+      "sha256": "f10990d3da8a55198f64bce464d59417bcbd719945dd1e95b46c3ed37bef3963",
+      "gray_pixels_sha256": "73b7648311d99731e18ae15d8d697e3463de181e606850be429ead8f63b6a274",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test036.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test036.png",
+      "git_blob_sha1": "6849f70fa6cf7f4ca4e77eaefa7bb02e4c1af565",
+      "sha256": "bca7b2561ac285d92b624bea36a9b663e3646e38f090e3236e5c7267ab99988c",
+      "gray_pixels_sha256": "1675f94d702e9b6632027555da683b19c1442fdd14a12d68093aede8a8cb8fc0",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test037.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test037.png",
+      "git_blob_sha1": "26f1ae7f4f26d9e9ec058a7c192f714e28226465",
+      "sha256": "c04809c41445b37b2b17cfbdf0342dfa891c9854a57866dabed27c499ab8a803",
+      "gray_pixels_sha256": "9537dbe268fc8f98c7e5dbc8f8e03cd93eae2bf1b40cebb792822ce14d7a7a49",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test038.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test038.png",
+      "git_blob_sha1": "aa44751ac09c004d69774495b20adb9da71be847",
+      "sha256": "a076c1f412a65ca94ba712b8158a13b93502732f3e8470a5c1367fc3d1134fe2",
+      "gray_pixels_sha256": "603c355ab970d2e3ce10a6842deff9c121d5eea4e15057f3caeb5cf514155650",
+      "width": 321,
+      "height": 481,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test039.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test039.png",
+      "git_blob_sha1": "91cf74be07ec6213dfbf129a90f9b06f507209fb",
+      "sha256": "2c5c513bcc633ca5a3639ce4c45d89cdb400e6748fcd7c668aacaa04f9d045d5",
+      "gray_pixels_sha256": "c52ecdc9a19cfc9d778bea5e20b98593374b0ea8782884da906a0b01c03f6f86",
+      "width": 321,
+      "height": 481,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test040.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test040.png",
+      "git_blob_sha1": "a78719c0a7da441a7d21a700f3720a96cedb8df1",
+      "sha256": "f79ef5e81e07c003736d1af6ddb616fb8f29f7747769315adf591ad515e726fc",
+      "gray_pixels_sha256": "30e66732c09c42639ee0699f4021308805f866e953c4f7a207e05b718f7e5cc1",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test041.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test041.png",
+      "git_blob_sha1": "b578e8b863ba3cb0a265bda9417edf0ac9c797f4",
+      "sha256": "646c912a3e15bcd228ed49f6de5c63a32f82dbbbb36b15529ecddeff91e495e5",
+      "gray_pixels_sha256": "209276713fe7592abc325c65d96d0b83ac5e4dcc1daa697d9b4bddad6a37bb73",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test042.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test042.png",
+      "git_blob_sha1": "215b78f2c6990db6c89d078f65578b4e3e4f5f6e",
+      "sha256": "78cab10bcad2df64cbd0fc17ce0cb5af95ff98cbb1ee27f2664eccea93d555c2",
+      "gray_pixels_sha256": "0835161eeb5a546552f2c2b23f4b53da53d8d718d718b835b5fd54ab41cd7413",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test043.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test043.png",
+      "git_blob_sha1": "17a095c64dbf0126513bdc4307b749042dcfb991",
+      "sha256": "5ae7bac9730294377d5ca0e711facff8aa7bdc388d46feb7fa23398d055455ec",
+      "gray_pixels_sha256": "8f795a7dc49ef602def71922df956dffc2ced15e3ecaac854265aabe6cdb3a99",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test044.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test044.png",
+      "git_blob_sha1": "c8baefb624ac07092ce1c195893034ad12b88053",
+      "sha256": "cedc1ec61bde1eb220abe22d3753546ddae9e2600c38901721c3f7c1d4fd8f3e",
+      "gray_pixels_sha256": "2a46d807e70ea6d422a77c00e5dbbefbd97a1f289f1d3ed54c8ac43742511242",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test045.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test045.png",
+      "git_blob_sha1": "3e756a44ae9733721af35eccc3302f59fd44ebc3",
+      "sha256": "ba387a966b0980d984bc4a34823ff70f33b207c13c62256f2be7a55a30e9aa9b",
+      "gray_pixels_sha256": "45d896b836f41b6f7e678342b213f09a5842d7524efb0e7512582b8a9c7401da",
+      "width": 321,
+      "height": 481,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test046.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test046.png",
+      "git_blob_sha1": "61b8545aec38e66a7103fa1f10ae6838c7669ea4",
+      "sha256": "52ed8a3381605a00da47f1306ce4d2c71c5310bf49c6b9ada2a194146854db53",
+      "gray_pixels_sha256": "d2a2e55f5d134d5332ff6ca3aa928bf77909258541ff33c046caa93b1861db17",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test047.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test047.png",
+      "git_blob_sha1": "6631fb17857ae33106928505466e372a81fa012f",
+      "sha256": "55021821543280a66567f78112fa84e8b6e0c0a21f38d15c013c3de7127f4acf",
+      "gray_pixels_sha256": "6244e8e17af15d8ed4c9f1d514c177315f9d85f937d283eacadbdcaadeb7a121",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test048.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test048.png",
+      "git_blob_sha1": "ce2da104e72a0db8370180420b8d6e160db87c91",
+      "sha256": "f303f403f3a6574a2f45c7594ce390a80b1677e35ee74b9c31edf54fa8e4f7c8",
+      "gray_pixels_sha256": "86dcfc7447275e1b7a9a8db869cf7b50495b88bf44f41bfbdd3ebbd17b48475e",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test049.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test049.png",
+      "git_blob_sha1": "69569e8d8e1038202f51745cf22934bd4493fa4e",
+      "sha256": "a9864e710ad5e3feaa08ac114bbe05714466b888cb16a689ac2489e2d5b0d7e5",
+      "gray_pixels_sha256": "d792d82e3cf87fc1ee49ad1e39f3de94bce971c80223c1a12240966f6b580d62",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test050.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test050.png",
+      "git_blob_sha1": "c0d24f8097990ed2411fd72d07ba8ba241881e29",
+      "sha256": "24cb8d9565e5469ef6e336cb7ab26f98c85a3b1d09aef0d67e79940a5ef257ac",
+      "gray_pixels_sha256": "90085664dd245f4264d00aa4fa97e851f3fd5f8c041bdde4d1444454d1edc81a",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test051.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test051.png",
+      "git_blob_sha1": "25e51506bc9bb451359bc53bc81bceae48cdd947",
+      "sha256": "3c12ea89553d44808bc4fb44f9558878cb96cdc994590c877c6d2faca2fc72c4",
+      "gray_pixels_sha256": "f806a0f10302a92c4d3ee229a1f19e05d919267ed414def3d5d032f38e232e3d",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test052.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test052.png",
+      "git_blob_sha1": "92f4c9970ae012585986d704b7b7f8c45a130e01",
+      "sha256": "7bf722086b02521cbf254648b24462b97a63869a85d160c1c410bb0fbe8533ac",
+      "gray_pixels_sha256": "a82a4081ee0784c2a2b0eff825b5855d23947262d51cf44954814ce3326865a4",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test053.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test053.png",
+      "git_blob_sha1": "cc4a9c82399c589ac671e77836d6d6878b6537b0",
+      "sha256": "235bbd5e9e72ece8e9cf439d1c95f89d41a94efd5e0e48ff6eaa053e5f0378de",
+      "gray_pixels_sha256": "ba93aed752efa043fc6ba70aff827cf20c8d27cc224354ad506e209ff8e8649a",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test054.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test054.png",
+      "git_blob_sha1": "5160e4d4ae9369b26f349f3f97d7f0465a9bab70",
+      "sha256": "ae319876af64a54390e312e11e405eed0ab85707e55c1b54106e5dd25e2406bf",
+      "gray_pixels_sha256": "5832c12a5d6aa8beb941d400052777958bba59077bf2ec6fcc9a4723b33026cf",
+      "width": 321,
+      "height": 481,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test055.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test055.png",
+      "git_blob_sha1": "b7b4ad060b38d5cf390079a609d4a60040b2c930",
+      "sha256": "ab39e645bd055dc0d4f10ccedad26d54712745828860f9153cfc99094eb38a1e",
+      "gray_pixels_sha256": "0097ce01e59029f6e0d4aec0db51642d9fdfaeb20b76f2e1e3501fca53dd2669",
+      "width": 321,
+      "height": 481,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test056.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test056.png",
+      "git_blob_sha1": "ee872cbc77e13a7001d686bd3efc19bbb904657c",
+      "sha256": "87c7e3c0112781479ae9196952a13c33364168c366b4a546f6bd185c6be7efd6",
+      "gray_pixels_sha256": "16fa30fe150aba3a03c124780137af0ade290cbcef8c32d944003e51cd07fa1f",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test057.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test057.png",
+      "git_blob_sha1": "506c09ad6c11ccbb66ce936a9bbfb387072aec19",
+      "sha256": "83b32759876dd2b3d024e78823bf414830a2e1433d74f0500cbb6dcd6e0a13e3",
+      "gray_pixels_sha256": "a83304d15d9adc000227a9bcb7d0fe9d58cc06537a70596a5ed888aa3918270e",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test058.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test058.png",
+      "git_blob_sha1": "a698c1be659c909b2522c4a442fcc887e228c687",
+      "sha256": "e321bae2f2802b76ae00b279aa04450434c7b20c0b38ad956cb91f74b3ca9e0f",
+      "gray_pixels_sha256": "d672640e831bdb21d11ea255c5319d93e90249f98123414014ee635436507441",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test059.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test059.png",
+      "git_blob_sha1": "e9a95421610175032468bfe980dcff90974ae886",
+      "sha256": "88232cf229ae887c088cc76ce8a0f43e83761432956732fb5f2fb87c691574fd",
+      "gray_pixels_sha256": "cbf2722123dbe786af907a6bc3462ba3a1f9197c8cd60fd4ab1dac3985a40254",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test060.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test060.png",
+      "git_blob_sha1": "e2ab328ffc6ab89254274241056564087db7763b",
+      "sha256": "8f900a9ea1da160e442ce5b62ed139fe651f6d35171371314f813a301f3b3c4b",
+      "gray_pixels_sha256": "d3493ee1f7fd5022b4c0ab711b4ee9519d932b42c065540cef2488440061e1ea",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test061.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test061.png",
+      "git_blob_sha1": "c756795ddbe3d014bc870c42cc10d5541a1dc2f9",
+      "sha256": "09c5e1cb5b17d6073358dd1df9385a7bec3ddaccb34124060de6e30b9fa80481",
+      "gray_pixels_sha256": "d22734ad0b6b49e017e5731d457c567931a6d864275cc65f0f9fc684b2d8d132",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test062.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test062.png",
+      "git_blob_sha1": "df9d00608da73d471ee980f4d42846b1ca2aa773",
+      "sha256": "7697d1cb6007fa4d01455508d3436ff936a0e1915a3fb17dbc95ec332a7232c3",
+      "gray_pixels_sha256": "959ba3aa340c30d0c1d5723d00ecdfec262ae8ded2a292d48c57df3794e285e7",
+      "width": 321,
+      "height": 481,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test063.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test063.png",
+      "git_blob_sha1": "428e01f1e0754d62f53e7cc992c7418db337f17c",
+      "sha256": "6b9171d3a2db8e5784a211c2a1d94de02b147acdd04f603d6df6c29db6b38700",
+      "gray_pixels_sha256": "a8ac5972efa0e021b6ae011db89d50dc430167fabd68499be24bba5dffb35cf3",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test064.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test064.png",
+      "git_blob_sha1": "ebf7555f36090723232743ea000ccdf1d2d2ef4f",
+      "sha256": "1f705d2e47aeea31d31bc13cb02024cccdb268ea19adb8b5487d4a899e0a9e1b",
+      "gray_pixels_sha256": "e3abfcafce3c27ca4193763f9e1be5de3dff0daf3a6cb2012812379e456c5ea7",
+      "width": 321,
+      "height": 481,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test065.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test065.png",
+      "git_blob_sha1": "fd81cbb37cc889fc60aef888853c2597964dc0f2",
+      "sha256": "8ccba9966431cd0928054c49b4b70ffd95a25b821b6d6d6f3de9090bb57781ab",
+      "gray_pixels_sha256": "61bec3ed73f9041e9768455a660d5c5d4e6502a6eef5f9dfbaf86d1844acddb1",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test066.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test066.png",
+      "git_blob_sha1": "42feafc81bb429998d6c2e67a1c3b45974ffc415",
+      "sha256": "473d35176134c1bb2ad3d7e915c5e7f397d625f1245f5d7cb23bdfd46ad36485",
+      "gray_pixels_sha256": "e5f4fcee8db2250b7a360d1e43987e977ba1a324ddfd59f9440e041475290347",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test067.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test067.png",
+      "git_blob_sha1": "9a7cf3682cde6e01f9e7ab545c946e232ccc5ee5",
+      "sha256": "b045137f029e1c406ba0cec6363d1d09fcfd1ff01298682e98066770cc302fd6",
+      "gray_pixels_sha256": "e925918bf7dd7ae3e275dfd81437f15405415bcb8a1a97edac5fa019c9036107",
+      "width": 321,
+      "height": 481,
+      "source_group": "bsd68"
+    },
+    {
+      "path": "data/raw/bsd68/test068.png",
+      "source_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test068.png",
+      "git_blob_sha1": "0c1048008d12593fc60cec20e6d1c2700312a77f",
+      "sha256": "26fcaab8eeb61b86e4ed9aa8dcb23c2b6ee652ca3ea7ff545e7e27610dec2c7c",
+      "gray_pixels_sha256": "16183852fa6a9a92610b92a2488b3632e5d6b34577373232e473b926be47f6ce",
+      "width": 481,
+      "height": 321,
+      "source_group": "bsd68"
+    }
+  ],
+  "exact_decoded_overlap_with_previous_splits": {
+    "train": [],
+    "val": [],
+    "test": []
+  },
+  "audit_limit": "No identical full grayscale image across splits; no near-duplicate, crop-identity or scene-identity audit",
+  "use": "held-out evaluation after training protocol fixed; never used for training or calibration"
+}

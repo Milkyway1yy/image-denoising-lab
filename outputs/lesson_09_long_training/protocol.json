@@ -1,0 +1,40 @@
+{
+  "epochs": 200,
+  "batch_size": 8,
+  "patch_size": 40,
+  "learning_rate": 0.001,
+  "lr_milestones": [
+    120,
+    160
+  ],
+  "lr_gamma": 0.5,
+  "model_seed": 2026,
+  "data_seed": 1234,
+  "loader_seed": 2026,
+  "sigma_seed": 707,
+  "threads": 2,
+  "validate_every_epochs": 20,
+  "save_every_epochs": 10,
+  "fixed_sigma": 25,
+  "mixed_sigma_upper": 50,
+  "final_step": 9000,
+  "torch_version": "2.14.1",
+  "manifest_sha256": "e950cc7ced5066ea4fdad3466db6697b07c092609370c11c1db22d26ce242b6c",
+  "source_sha256": {
+    "lesson_03_train.py": "76468ddbc1457fea4a55f6533034f54b1d042c5c856fcbb34543b858e20a1720",
+    "lesson_04_data.py": "ef9261c5e07d944ee48737b54a510143476369290bed987f0a96cb5e6c56c657",
+    "lesson_05_baseline.py": "5fef36bb9d7569e4bbd1bb6314c32b26e315faf5c81457e671491dd1ce2cd12e",
+    "lesson_07_mixed_noise.py": "248d8d4ea9f8b367352f1809430aaa0e341cb87f83eee2cef54aee7321b881cf",
+    "lesson_09_long_training.py": "6b65601606a26c526161df78e4138a7ce23361c779e49183394b1241d216db08"
+  },
+  "checkpoint_rule": "final step 9000 for both; step900 saved as within-run reference",
+  "pairing": "one shared batch of clean patches and standard noise for both models",
+  "comparison_limit": "budget AND LR milestones differ from lesson05/07; one paired seed",
+  "validation": "40 full images, fixed noise seed1234; sigma25 monitoring every20 epochs",
+  "final_validation": "sigmas 0,5,10,15,25,35,50,75; raw floats PSNR and SSIM",
+  "test_use": "no test images read in this experiment",
+  "old_checkpoints": {
+    "fixed": "22840d81f6e65a5703db1d3d8730abe10470df8fbd02f384262837a22129c702",
+    "mixed": "c57e008fb82c24013fc1aff2235a7db558f4a57107aa7dbc324e5d10126ce07f"
+  }
+}

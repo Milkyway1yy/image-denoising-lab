@@ -1,0 +1,7 @@
+{
+  "study_plan_sha256": "76df8ec6ae58d0843fc963f75b44dd57020db51ae7a4d3ceb307f3bf02b4f1f1",
+  "seed": 2027,
+  "source_sha256": "ce146ffdaa296f32f38678d11b1931dd28f4fae8eb969ebaaabbd94d6122e65e",
+  "implementation_sha256": "c08b596bf480f69cf2799277b0cfda9c60f55901d7b1011fc5f61fb0570f433d",
+  "common_calibration_random_streams": true
+}

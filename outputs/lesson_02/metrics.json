@@ -1,0 +1,28 @@
+{
+  "image": "synthetic teaching image, 320x320; not a benchmark dataset",
+  "sigma_255_scale": 25,
+  "seed": 42,
+  "device": "cpu",
+  "torch_version": "2.14.1",
+  "numpy_version": "2.5.4",
+  "weights_url": "https://github.com/cszn/KAIR/releases/download/v1.0/dncnn_25.pth",
+  "weights_sha256": "0451a70de9b672ae037270498fbb1c17a1c1c4403785df586ff65df5b858e5b0",
+  "parameter_count": 555137,
+  "input_shape": [
+    1,
+    1,
+    320,
+    320
+  ],
+  "metric_protocol": "raw float arrays; peak=1; no clipping, quantization or border crop",
+  "noisy": {
+    "mse": 0.009683806211546103,
+    "psnr_db": 20.13953910070689
+  },
+  "restored": {
+    "mse": 0.00012903557862285503,
+    "psnr_db": 38.892905263738484
+  },
+  "noise_prediction_mse": 0.0001290355867240578,
+  "image_reconstruction_mse": 0.00012903557217214257
+}

@@ -1,0 +1,57 @@
+{
+  "split": "Set12 (12 images), untouched by training and checkpoint selection",
+  "sigmas": [
+    0,
+    5,
+    10,
+    15,
+    25,
+    35,
+    50,
+    75
+  ],
+  "data_seed": 1234,
+  "checkpoint_selection": "step 900 for both own models",
+  "checkpoint_sha256": {
+    "fixed": "22840d81f6e65a5703db1d3d8730abe10470df8fbd02f384262837a22129c702",
+    "mixed": "c57e008fb82c24013fc1aff2235a7db558f4a57107aa7dbc324e5d10126ce07f",
+    "official_reference": "0451a70de9b672ae037270498fbb1c17a1c1c4403785df586ff65df5b858e5b0"
+  },
+  "manifest_sha256": "e950cc7ced5066ea4fdad3466db6697b07c092609370c11c1db22d26ce242b6c",
+  "noise": "same standard Gaussian field per image, scaled across sigmas; unbounded additive noise",
+  "psnr": "float64 MSE, peak=1, full image; arithmetic mean of per-image PSNR",
+  "ssim": {
+    "data_range": 1.0,
+    "gaussian_weights": true,
+    "sigma": 1.5,
+    "win_size": 11,
+    "use_sample_covariance": false,
+    "K1": 0.01,
+    "K2": 0.03,
+    "channel_axis": null,
+    "edge_handling": "library averages valid centers after discarding 5-pixel window margin"
+  },
+  "array_protocol": "no clipping or quantization before either metric; PNGs are display only",
+  "gaussian_baseline": {
+    "spatial_sigma": 1.0,
+    "radius": 2,
+    "mode": "reflect",
+    "tuned_on_test": false
+  },
+  "official_reference": "sigma25 only; author weights; different uncontrolled training budget, not own work",
+  "qualitative_selection": [
+    "preset first Set12 image at sigma25",
+    "worst mixed-minus-input PSNR at sigma5",
+    "worst mixed-minus-fixed PSNR at sigma25",
+    "lowest mixed PSNR at sigma75"
+  ],
+  "training_updates": 0,
+  "test_driven_parameter_changes": 0,
+  "versions": {
+    "torch": "2.14.1",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "skimage": "0.26.0"
+  },
+  "script_sha256": "3b9789d35a04bf8f075d4af7447aa9997b8a8ca89bee5895fe155bc7c5534cae"
+}

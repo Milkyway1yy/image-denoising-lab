@@ -1,0 +1,293 @@
+{
+  "summary": [
+    {
+      "sigma": 0,
+      "input": {
+        "psnr_db": null,
+        "ssim": 1.0
+      },
+      "gaussian": {
+        "psnr_db": 26.74148681208904,
+        "ssim": 0.8192838920407552
+      },
+      "old_fixed": {
+        "psnr_db": 27.62157418451681,
+        "ssim": 0.741443583771545
+      },
+      "old_mixed": {
+        "psnr_db": 34.764611671496944,
+        "ssim": 0.9540949706263527
+      },
+      "fixed": {
+        "psnr_db": 28.775133646072653,
+        "ssim": 0.7937772618807366
+      },
+      "mixed": {
+        "psnr_db": 25.3160594097525,
+        "ssim": 0.9579804559723293
+      },
+      "fixed_gain_vs_old": 1.1535594615558438,
+      "fixed_better_than_old_fixed_images": 40,
+      "fixed_better_than_input_images": 0,
+      "fixed_better_than_gaussian_images": 31,
+      "mixed_gain_vs_old": -9.448552261744442,
+      "mixed_better_than_old_mixed_images": 3,
+      "mixed_better_than_input_images": 0,
+      "mixed_better_than_gaussian_images": 12
+    },
+    {
+      "sigma": 5,
+      "input": {
+        "psnr_db": 34.1473306568909,
+        "ssim": 0.8952011802961677
+      },
+      "gaussian": {
+        "psnr_db": 26.624555820910416,
+        "ssim": 0.8110245694524675
+      },
+      "old_fixed": {
+        "psnr_db": 27.55679174123777,
+        "ssim": 0.7320451026255295
+      },
+      "old_mixed": {
+        "psnr_db": 32.946356173750885,
+        "ssim": 0.9205247014153197
+      },
+      "fixed": {
+        "psnr_db": 28.771146719843056,
+        "ssim": 0.7942014027065666
+      },
+      "mixed": {
+        "psnr_db": 27.882921490309343,
+        "ssim": 0.9401465427153951
+      },
+      "fixed_gain_vs_old": 1.2143549786052859,
+      "fixed_better_than_old_fixed_images": 40,
+      "fixed_better_than_input_images": 3,
+      "fixed_better_than_gaussian_images": 31,
+      "mixed_gain_vs_old": -5.0634346834415425,
+      "mixed_better_than_old_mixed_images": 3,
+      "mixed_better_than_input_images": 2,
+      "mixed_better_than_gaussian_images": 27
+    },
+    {
+      "sigma": 10,
+      "input": {
+        "psnr_db": 28.126730737031558,
+        "ssim": 0.7327826137353616
+      },
+      "gaussian": {
+        "psnr_db": 26.327073442857557,
+        "ssim": 0.7883239376039194
+      },
+      "old_fixed": {
+        "psnr_db": 27.496392413931186,
+        "ssim": 0.7224682991958961
+      },
+      "old_mixed": {
+        "psnr_db": 30.41889260673768,
+        "ssim": 0.8561442703343122
+      },
+      "fixed": {
+        "psnr_db": 28.79321898875237,
+        "ssim": 0.7989498800681992
+      },
+      "mixed": {
+        "psnr_db": 30.524251710379822,
+        "ssim": 0.9129092631364845
+      },
+      "fixed_gain_vs_old": 1.296826574821182,
+      "fixed_better_than_old_fixed_images": 40,
+      "fixed_better_than_input_images": 19,
+      "fixed_better_than_gaussian_images": 37,
+      "mixed_gain_vs_old": 0.10535910364214374,
+      "mixed_better_than_old_mixed_images": 19,
+      "mixed_better_than_input_images": 35,
+      "mixed_better_than_gaussian_images": 40
+    },
+    {
+      "sigma": 15,
+      "input": {
+        "psnr_db": 24.604905810339403,
+        "ssim": 0.6044444998671666
+      },
+      "gaussian": {
+        "psnr_db": 25.91931231412466,
+        "ssim": 0.7555777768027053
+      },
+      "old_fixed": {
+        "psnr_db": 27.53383158215513,
+        "ssim": 0.7313726121734581
+      },
+      "old_mixed": {
+        "psnr_db": 28.533142553058177,
+        "ssim": 0.7955989574208328
+      },
+      "fixed": {
+        "psnr_db": 28.808347058045786,
+        "ssim": 0.8079635430806918
+      },
+      "mixed": {
+        "psnr_db": 30.00964687615031,
+        "ssim": 0.8743928315501357
+      },
+      "fixed_gain_vs_old": 1.2745154758906558,
+      "fixed_better_than_old_fixed_images": 40,
+      "fixed_better_than_input_images": 39,
+      "fixed_better_than_gaussian_images": 38,
+      "mixed_gain_vs_old": 1.4765043230921329,
+      "mixed_better_than_old_mixed_images": 39,
+      "mixed_better_than_input_images": 40,
+      "mixed_better_than_gaussian_images": 40
+    },
+    {
+      "sigma": 25,
+      "input": {
+        "psnr_db": 20.167930727023343,
+        "ssim": 0.4335934405690443
+      },
+      "gaussian": {
+        "psnr_db": 24.93869185627387,
+        "ssim": 0.677381791956987
+      },
+      "old_fixed": {
+        "psnr_db": 26.82960423743566,
+        "ssim": 0.7466070065136359
+      },
+      "old_mixed": {
+        "psnr_db": 26.116156184845238,
+        "ssim": 0.6968207592319897
+      },
+      "fixed": {
+        "psnr_db": 28.043209047041124,
+        "ssim": 0.8158920193746519
+      },
+      "mixed": {
+        "psnr_db": 27.670430479532662,
+        "ssim": 0.796556336291516
+      },
+      "fixed_gain_vs_old": 1.2136048096054637,
+      "fixed_better_than_old_fixed_images": 40,
+      "fixed_better_than_input_images": 40,
+      "fixed_better_than_gaussian_images": 40,
+      "mixed_gain_vs_old": 1.5542742946874242,
+      "mixed_better_than_old_mixed_images": 40,
+      "mixed_better_than_input_images": 40,
+      "mixed_better_than_gaussian_images": 40
+    },
+    {
+      "sigma": 35,
+      "input": {
+        "psnr_db": 17.24536973225764,
+        "ssim": 0.3267212297329669
+      },
+      "gaussian": {
+        "psnr_db": 23.879121265362407,
+        "ssim": 0.5998343112287057
+      },
+      "old_fixed": {
+        "psnr_db": 22.879097897919728,
+        "ssim": 0.5468884220311128
+      },
+      "old_mixed": {
+        "psnr_db": 24.279580975670246,
+        "ssim": 0.5998737099279967
+      },
+      "fixed": {
+        "psnr_db": 22.615048325494712,
+        "ssim": 0.5336971615671426
+      },
+      "mixed": {
+        "psnr_db": 26.03728869779235,
+        "ssim": 0.727427541565154
+      },
+      "fixed_gain_vs_old": -0.2640495724250158,
+      "fixed_better_than_old_fixed_images": 8,
+      "fixed_better_than_input_images": 40,
+      "fixed_better_than_gaussian_images": 10,
+      "mixed_gain_vs_old": 1.7577077221221025,
+      "mixed_better_than_old_mixed_images": 40,
+      "mixed_better_than_input_images": 40,
+      "mixed_better_than_gaussian_images": 40
+    },
+    {
+      "sigma": 50,
+      "input": {
+        "psnr_db": 14.147330814064537,
+        "ssim": 0.22644984510711005
+      },
+      "gaussian": {
+        "psnr_db": 22.314637976201197,
+        "ssim": 0.5004935377302375
+      },
+      "old_fixed": {
+        "psnr_db": 17.514003437505274,
+        "ssim": 0.3223124727994275
+      },
+      "old_mixed": {
+        "psnr_db": 22.104583585044907,
+        "ssim": 0.4804442599766217
+      },
+      "fixed": {
+        "psnr_db": 16.845689839953753,
+        "ssim": 0.3009411961872175
+      },
+      "mixed": {
+        "psnr_db": 24.135326929862337,
+        "ssim": 0.6270123390456763
+      },
+      "fixed_gain_vs_old": -0.6683135975515206,
+      "fixed_better_than_old_fixed_images": 0,
+      "fixed_better_than_input_images": 40,
+      "fixed_better_than_gaussian_images": 0,
+      "mixed_gain_vs_old": 2.030743344817431,
+      "mixed_better_than_old_mixed_images": 40,
+      "mixed_better_than_input_images": 40,
+      "mixed_better_than_gaussian_images": 40
+    },
+    {
+      "sigma": 75,
+      "input": {
+        "psnr_db": 10.62550541214475,
+        "ssim": 0.13588712346005855
+      },
+      "gaussian": {
+        "psnr_db": 19.97936354022047,
+        "ssim": 0.37983105794121175
+      },
+      "old_fixed": {
+        "psnr_db": 12.541026678813981,
+        "ssim": 0.17433516906402297
+      },
+      "old_mixed": {
+        "psnr_db": 17.875100256565606,
+        "ssim": 0.3017133251267957
+      },
+      "fixed": {
+        "psnr_db": 12.273400716590256,
+        "ssim": 0.16855180020463012
+      },
+      "mixed": {
+        "psnr_db": 20.520376278551016,
+        "ssim": 0.4178408009278661
+      },
+      "fixed_gain_vs_old": -0.26762596222372537,
+      "fixed_better_than_old_fixed_images": 0,
+      "fixed_better_than_input_images": 40,
+      "fixed_better_than_gaussian_images": 0,
+      "mixed_gain_vs_old": 2.64527602198541,
+      "mixed_better_than_old_mixed_images": 40,
+      "mixed_better_than_input_images": 40,
+      "mixed_better_than_gaussian_images": 36
+    }
+  ],
+  "checkpoint_sha256": "2db38c73592964a3b2e8041a08d6a9e18be010ca41dff744870d32fb1064fa2f",
+  "checkpoint_step": 9000,
+  "old_results_reproduced": true,
+  "states_unchanged_during_eval": true,
+  "test_images_read": 0,
+  "scope": "validation, one paired training seed; extended budget and scaled LR schedule",
+  "image_count": 40,
+  "rows": 1920,
+  "null_note": "sigma0 input PSNR is infinity"
+}

@@ -1,0 +1,1090 @@
+[
+  {
+    "name": "test001.png",
+    "path": "testsets/BSD68/test001.png",
+    "sha": "5cfe1a801bacad1afa46f38177fda0d069e5aeca",
+    "size": 118864,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test001.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test001.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/5cfe1a801bacad1afa46f38177fda0d069e5aeca",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test001.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test001.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/5cfe1a801bacad1afa46f38177fda0d069e5aeca",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test001.png"
+    }
+  },
+  {
+    "name": "test002.png",
+    "path": "testsets/BSD68/test002.png",
+    "sha": "9e2e31b25953258ff9c21f7ecac8cf18a5823811",
+    "size": 74483,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test002.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test002.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/9e2e31b25953258ff9c21f7ecac8cf18a5823811",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test002.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test002.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/9e2e31b25953258ff9c21f7ecac8cf18a5823811",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test002.png"
+    }
+  },
+  {
+    "name": "test003.png",
+    "path": "testsets/BSD68/test003.png",
+    "sha": "8472721a389d1cd4e2d7b8c3f39e221db950c32f",
+    "size": 86227,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test003.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test003.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/8472721a389d1cd4e2d7b8c3f39e221db950c32f",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test003.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test003.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/8472721a389d1cd4e2d7b8c3f39e221db950c32f",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test003.png"
+    }
+  },
+  {
+    "name": "test004.png",
+    "path": "testsets/BSD68/test004.png",
+    "sha": "817f8d0db4f97a28653fce065cb33421aa21a4bc",
+    "size": 84485,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test004.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test004.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/817f8d0db4f97a28653fce065cb33421aa21a4bc",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test004.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test004.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/817f8d0db4f97a28653fce065cb33421aa21a4bc",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test004.png"
+    }
+  },
+  {
+    "name": "test005.png",
+    "path": "testsets/BSD68/test005.png",
+    "sha": "57274ee80dabe13cdbf81435ea150b7996c11fa6",
+    "size": 97073,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test005.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test005.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/57274ee80dabe13cdbf81435ea150b7996c11fa6",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test005.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test005.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/57274ee80dabe13cdbf81435ea150b7996c11fa6",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test005.png"
+    }
+  },
+  {
+    "name": "test006.png",
+    "path": "testsets/BSD68/test006.png",
+    "sha": "906c8efa098edf16aae7feb0aa75b24c030dc0d9",
+    "size": 71584,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test006.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test006.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/906c8efa098edf16aae7feb0aa75b24c030dc0d9",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test006.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test006.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/906c8efa098edf16aae7feb0aa75b24c030dc0d9",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test006.png"
+    }
+  },
+  {
+    "name": "test007.png",
+    "path": "testsets/BSD68/test007.png",
+    "sha": "86eb84789ab903f3af0b880faa6c1ede0c16fce7",
+    "size": 101018,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test007.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test007.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/86eb84789ab903f3af0b880faa6c1ede0c16fce7",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test007.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test007.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/86eb84789ab903f3af0b880faa6c1ede0c16fce7",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test007.png"
+    }
+  },
+  {
+    "name": "test008.png",
+    "path": "testsets/BSD68/test008.png",
+    "sha": "bb94432641753fe11e70ee65bb445bbd3a85b977",
+    "size": 115601,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test008.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test008.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/bb94432641753fe11e70ee65bb445bbd3a85b977",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test008.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test008.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/bb94432641753fe11e70ee65bb445bbd3a85b977",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test008.png"
+    }
+  },
+  {
+    "name": "test009.png",
+    "path": "testsets/BSD68/test009.png",
+    "sha": "6480cbd5018684023b32dec816714a55d68eb217",
+    "size": 93022,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test009.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test009.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/6480cbd5018684023b32dec816714a55d68eb217",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test009.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test009.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/6480cbd5018684023b32dec816714a55d68eb217",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test009.png"
+    }
+  },
+  {
+    "name": "test010.png",
+    "path": "testsets/BSD68/test010.png",
+    "sha": "a10df5ba336bb0c71ad53989fcd5f7cd5c250928",
+    "size": 89721,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test010.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test010.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/a10df5ba336bb0c71ad53989fcd5f7cd5c250928",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test010.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test010.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/a10df5ba336bb0c71ad53989fcd5f7cd5c250928",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test010.png"
+    }
+  },
+  {
+    "name": "test011.png",
+    "path": "testsets/BSD68/test011.png",
+    "sha": "5743cae8f03fb95e1605b8172c1d6ad2fc2e84c9",
+    "size": 92534,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test011.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test011.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/5743cae8f03fb95e1605b8172c1d6ad2fc2e84c9",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test011.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test011.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/5743cae8f03fb95e1605b8172c1d6ad2fc2e84c9",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test011.png"
+    }
+  },
+  {
+    "name": "test012.png",
+    "path": "testsets/BSD68/test012.png",
+    "sha": "ed730e858a1aac952ab7f16b5b65bb4c05efe5d9",
+    "size": 103143,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test012.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test012.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/ed730e858a1aac952ab7f16b5b65bb4c05efe5d9",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test012.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test012.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/ed730e858a1aac952ab7f16b5b65bb4c05efe5d9",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test012.png"
+    }
+  },
+  {
+    "name": "test013.png",
+    "path": "testsets/BSD68/test013.png",
+    "sha": "5ee3db53cc7ac27c1a492ee164795bd7f9eef7ea",
+    "size": 92986,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test013.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test013.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/5ee3db53cc7ac27c1a492ee164795bd7f9eef7ea",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test013.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test013.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/5ee3db53cc7ac27c1a492ee164795bd7f9eef7ea",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test013.png"
+    }
+  },
+  {
+    "name": "test014.png",
+    "path": "testsets/BSD68/test014.png",
+    "sha": "21f064792c967a6167c7acbbecb4c268ffaac9cb",
+    "size": 81907,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test014.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test014.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/21f064792c967a6167c7acbbecb4c268ffaac9cb",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test014.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test014.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/21f064792c967a6167c7acbbecb4c268ffaac9cb",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test014.png"
+    }
+  },
+  {
+    "name": "test015.png",
+    "path": "testsets/BSD68/test015.png",
+    "sha": "83a93a70ecdf01100553a8db18bd72ed74338c92",
+    "size": 105365,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test015.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test015.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/83a93a70ecdf01100553a8db18bd72ed74338c92",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test015.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test015.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/83a93a70ecdf01100553a8db18bd72ed74338c92",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test015.png"
+    }
+  },
+  {
+    "name": "test016.png",
+    "path": "testsets/BSD68/test016.png",
+    "sha": "be5e85c056a7365bd1041a9d41e54ce812512bc7",
+    "size": 110448,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test016.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test016.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/be5e85c056a7365bd1041a9d41e54ce812512bc7",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test016.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test016.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/be5e85c056a7365bd1041a9d41e54ce812512bc7",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test016.png"
+    }
+  },
+  {
+    "name": "test017.png",
+    "path": "testsets/BSD68/test017.png",
+    "sha": "30cbe95c306f121794dadcb02fac28f5ddeebe86",
+    "size": 68933,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test017.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test017.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/30cbe95c306f121794dadcb02fac28f5ddeebe86",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test017.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test017.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/30cbe95c306f121794dadcb02fac28f5ddeebe86",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test017.png"
+    }
+  },
+  {
+    "name": "test018.png",
+    "path": "testsets/BSD68/test018.png",
+    "sha": "310e1a67b8074e696b55e083bb7b95c07f8657fe",
+    "size": 66310,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test018.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test018.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/310e1a67b8074e696b55e083bb7b95c07f8657fe",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test018.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test018.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/310e1a67b8074e696b55e083bb7b95c07f8657fe",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test018.png"
+    }
+  },
+  {
+    "name": "test019.png",
+    "path": "testsets/BSD68/test019.png",
+    "sha": "40568fa8643579c62d6b38c2f4cbbca72588ca21",
+    "size": 100373,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test019.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test019.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/40568fa8643579c62d6b38c2f4cbbca72588ca21",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test019.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test019.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/40568fa8643579c62d6b38c2f4cbbca72588ca21",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test019.png"
+    }
+  },
+  {
+    "name": "test020.png",
+    "path": "testsets/BSD68/test020.png",
+    "sha": "3b1215fd7157ac9fb0535963671cfdbda7d25dbe",
+    "size": 93264,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test020.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test020.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/3b1215fd7157ac9fb0535963671cfdbda7d25dbe",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test020.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test020.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/3b1215fd7157ac9fb0535963671cfdbda7d25dbe",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test020.png"
+    }
+  },
+  {
+    "name": "test021.png",
+    "path": "testsets/BSD68/test021.png",
+    "sha": "a5104bbf79ba75fc7a2ba0e08dbd00b9220effef",
+    "size": 114013,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test021.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test021.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/a5104bbf79ba75fc7a2ba0e08dbd00b9220effef",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test021.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test021.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/a5104bbf79ba75fc7a2ba0e08dbd00b9220effef",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test021.png"
+    }
+  },
+  {
+    "name": "test022.png",
+    "path": "testsets/BSD68/test022.png",
+    "sha": "993598102e9633fb3f5491b38bfb73e0e0d5562a",
+    "size": 109816,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test022.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test022.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/993598102e9633fb3f5491b38bfb73e0e0d5562a",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test022.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test022.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/993598102e9633fb3f5491b38bfb73e0e0d5562a",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test022.png"
+    }
+  },
+  {
+    "name": "test023.png",
+    "path": "testsets/BSD68/test023.png",
+    "sha": "496931740d815d5f6fbf990f97a8259e6c7de967",
+    "size": 95472,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test023.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test023.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/496931740d815d5f6fbf990f97a8259e6c7de967",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test023.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test023.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/496931740d815d5f6fbf990f97a8259e6c7de967",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test023.png"
+    }
+  },
+  {
+    "name": "test024.png",
+    "path": "testsets/BSD68/test024.png",
+    "sha": "bcc52f54ee5c73c7002143492cabc0ad45768849",
+    "size": 98740,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test024.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test024.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/bcc52f54ee5c73c7002143492cabc0ad45768849",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test024.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test024.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/bcc52f54ee5c73c7002143492cabc0ad45768849",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test024.png"
+    }
+  },
+  {
+    "name": "test025.png",
+    "path": "testsets/BSD68/test025.png",
+    "sha": "679a0f644dd641b523454769b310b07d086a1054",
+    "size": 78844,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test025.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test025.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/679a0f644dd641b523454769b310b07d086a1054",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test025.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test025.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/679a0f644dd641b523454769b310b07d086a1054",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test025.png"
+    }
+  },
+  {
+    "name": "test026.png",
+    "path": "testsets/BSD68/test026.png",
+    "sha": "c40c16ee42794215b8a1c0f54508f45c9132bf6c",
+    "size": 102342,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test026.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test026.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/c40c16ee42794215b8a1c0f54508f45c9132bf6c",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test026.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test026.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/c40c16ee42794215b8a1c0f54508f45c9132bf6c",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test026.png"
+    }
+  },
+  {
+    "name": "test027.png",
+    "path": "testsets/BSD68/test027.png",
+    "sha": "7af73cb06cdef88d6068ea7f6717963fa66b1229",
+    "size": 89409,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test027.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test027.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/7af73cb06cdef88d6068ea7f6717963fa66b1229",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test027.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test027.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/7af73cb06cdef88d6068ea7f6717963fa66b1229",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test027.png"
+    }
+  },
+  {
+    "name": "test028.png",
+    "path": "testsets/BSD68/test028.png",
+    "sha": "32205c1116257f68547adf5150d4dcb475ac83a7",
+    "size": 63234,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test028.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test028.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/32205c1116257f68547adf5150d4dcb475ac83a7",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test028.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test028.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/32205c1116257f68547adf5150d4dcb475ac83a7",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test028.png"
+    }
+  },
+  {
+    "name": "test029.png",
+    "path": "testsets/BSD68/test029.png",
+    "sha": "412b2820a08ef142476434140e5c7a8870b27206",
+    "size": 121370,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test029.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test029.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/412b2820a08ef142476434140e5c7a8870b27206",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test029.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test029.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/412b2820a08ef142476434140e5c7a8870b27206",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test029.png"
+    }
+  },
+  {
+    "name": "test030.png",
+    "path": "testsets/BSD68/test030.png",
+    "sha": "7d1ad1f4b9a2bcfbcf55bcdd8de7b03465dd03e9",
+    "size": 91178,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test030.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test030.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/7d1ad1f4b9a2bcfbcf55bcdd8de7b03465dd03e9",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test030.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test030.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/7d1ad1f4b9a2bcfbcf55bcdd8de7b03465dd03e9",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test030.png"
+    }
+  },
+  {
+    "name": "test031.png",
+    "path": "testsets/BSD68/test031.png",
+    "sha": "34d72585dc712eb8f8170cd6140624a76809d080",
+    "size": 130367,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test031.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test031.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/34d72585dc712eb8f8170cd6140624a76809d080",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test031.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test031.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/34d72585dc712eb8f8170cd6140624a76809d080",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test031.png"
+    }
+  },
+  {
+    "name": "test032.png",
+    "path": "testsets/BSD68/test032.png",
+    "sha": "3c6d60085dc5fc60c99f44bea0c545eb96230eee",
+    "size": 111318,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test032.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test032.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/3c6d60085dc5fc60c99f44bea0c545eb96230eee",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test032.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test032.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/3c6d60085dc5fc60c99f44bea0c545eb96230eee",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test032.png"
+    }
+  },
+  {
+    "name": "test033.png",
+    "path": "testsets/BSD68/test033.png",
+    "sha": "b44d2461ea4d164d6dbe238c1ba67ce077af6a2a",
+    "size": 92033,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test033.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test033.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/b44d2461ea4d164d6dbe238c1ba67ce077af6a2a",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test033.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test033.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/b44d2461ea4d164d6dbe238c1ba67ce077af6a2a",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test033.png"
+    }
+  },
+  {
+    "name": "test034.png",
+    "path": "testsets/BSD68/test034.png",
+    "sha": "2f9c7da39aa1af61b259ad6f3ef48bd3df5d3ca8",
+    "size": 78153,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test034.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test034.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/2f9c7da39aa1af61b259ad6f3ef48bd3df5d3ca8",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test034.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test034.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/2f9c7da39aa1af61b259ad6f3ef48bd3df5d3ca8",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test034.png"
+    }
+  },
+  {
+    "name": "test035.png",
+    "path": "testsets/BSD68/test035.png",
+    "sha": "062be110a52f699a9246d13d58be4339e57e4314",
+    "size": 100892,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test035.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test035.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/062be110a52f699a9246d13d58be4339e57e4314",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test035.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test035.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/062be110a52f699a9246d13d58be4339e57e4314",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test035.png"
+    }
+  },
+  {
+    "name": "test036.png",
+    "path": "testsets/BSD68/test036.png",
+    "sha": "6849f70fa6cf7f4ca4e77eaefa7bb02e4c1af565",
+    "size": 107971,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test036.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test036.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/6849f70fa6cf7f4ca4e77eaefa7bb02e4c1af565",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test036.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test036.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/6849f70fa6cf7f4ca4e77eaefa7bb02e4c1af565",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test036.png"
+    }
+  },
+  {
+    "name": "test037.png",
+    "path": "testsets/BSD68/test037.png",
+    "sha": "26f1ae7f4f26d9e9ec058a7c192f714e28226465",
+    "size": 94230,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test037.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test037.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/26f1ae7f4f26d9e9ec058a7c192f714e28226465",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test037.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test037.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/26f1ae7f4f26d9e9ec058a7c192f714e28226465",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test037.png"
+    }
+  },
+  {
+    "name": "test038.png",
+    "path": "testsets/BSD68/test038.png",
+    "sha": "aa44751ac09c004d69774495b20adb9da71be847",
+    "size": 98294,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test038.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test038.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/aa44751ac09c004d69774495b20adb9da71be847",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test038.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test038.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/aa44751ac09c004d69774495b20adb9da71be847",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test038.png"
+    }
+  },
+  {
+    "name": "test039.png",
+    "path": "testsets/BSD68/test039.png",
+    "sha": "91cf74be07ec6213dfbf129a90f9b06f507209fb",
+    "size": 80286,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test039.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test039.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/91cf74be07ec6213dfbf129a90f9b06f507209fb",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test039.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test039.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/91cf74be07ec6213dfbf129a90f9b06f507209fb",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test039.png"
+    }
+  },
+  {
+    "name": "test040.png",
+    "path": "testsets/BSD68/test040.png",
+    "sha": "a78719c0a7da441a7d21a700f3720a96cedb8df1",
+    "size": 97824,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test040.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test040.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/a78719c0a7da441a7d21a700f3720a96cedb8df1",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test040.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test040.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/a78719c0a7da441a7d21a700f3720a96cedb8df1",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test040.png"
+    }
+  },
+  {
+    "name": "test041.png",
+    "path": "testsets/BSD68/test041.png",
+    "sha": "b578e8b863ba3cb0a265bda9417edf0ac9c797f4",
+    "size": 98126,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test041.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test041.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/b578e8b863ba3cb0a265bda9417edf0ac9c797f4",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test041.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test041.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/b578e8b863ba3cb0a265bda9417edf0ac9c797f4",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test041.png"
+    }
+  },
+  {
+    "name": "test042.png",
+    "path": "testsets/BSD68/test042.png",
+    "sha": "215b78f2c6990db6c89d078f65578b4e3e4f5f6e",
+    "size": 89470,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test042.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test042.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/215b78f2c6990db6c89d078f65578b4e3e4f5f6e",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test042.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test042.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/215b78f2c6990db6c89d078f65578b4e3e4f5f6e",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test042.png"
+    }
+  },
+  {
+    "name": "test043.png",
+    "path": "testsets/BSD68/test043.png",
+    "sha": "17a095c64dbf0126513bdc4307b749042dcfb991",
+    "size": 86954,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test043.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test043.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/17a095c64dbf0126513bdc4307b749042dcfb991",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test043.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test043.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/17a095c64dbf0126513bdc4307b749042dcfb991",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test043.png"
+    }
+  },
+  {
+    "name": "test044.png",
+    "path": "testsets/BSD68/test044.png",
+    "sha": "c8baefb624ac07092ce1c195893034ad12b88053",
+    "size": 102569,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test044.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test044.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/c8baefb624ac07092ce1c195893034ad12b88053",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test044.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test044.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/c8baefb624ac07092ce1c195893034ad12b88053",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test044.png"
+    }
+  },
+  {
+    "name": "test045.png",
+    "path": "testsets/BSD68/test045.png",
+    "sha": "3e756a44ae9733721af35eccc3302f59fd44ebc3",
+    "size": 72731,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test045.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test045.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/3e756a44ae9733721af35eccc3302f59fd44ebc3",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test045.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test045.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/3e756a44ae9733721af35eccc3302f59fd44ebc3",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test045.png"
+    }
+  },
+  {
+    "name": "test046.png",
+    "path": "testsets/BSD68/test046.png",
+    "sha": "61b8545aec38e66a7103fa1f10ae6838c7669ea4",
+    "size": 117083,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test046.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test046.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/61b8545aec38e66a7103fa1f10ae6838c7669ea4",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test046.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test046.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/61b8545aec38e66a7103fa1f10ae6838c7669ea4",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test046.png"
+    }
+  },
+  {
+    "name": "test047.png",
+    "path": "testsets/BSD68/test047.png",
+    "sha": "6631fb17857ae33106928505466e372a81fa012f",
+    "size": 111024,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test047.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test047.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/6631fb17857ae33106928505466e372a81fa012f",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test047.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test047.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/6631fb17857ae33106928505466e372a81fa012f",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test047.png"
+    }
+  },
+  {
+    "name": "test048.png",
+    "path": "testsets/BSD68/test048.png",
+    "sha": "ce2da104e72a0db8370180420b8d6e160db87c91",
+    "size": 90269,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test048.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test048.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/ce2da104e72a0db8370180420b8d6e160db87c91",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test048.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test048.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/ce2da104e72a0db8370180420b8d6e160db87c91",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test048.png"
+    }
+  },
+  {
+    "name": "test049.png",
+    "path": "testsets/BSD68/test049.png",
+    "sha": "69569e8d8e1038202f51745cf22934bd4493fa4e",
+    "size": 79078,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test049.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test049.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/69569e8d8e1038202f51745cf22934bd4493fa4e",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test049.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test049.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/69569e8d8e1038202f51745cf22934bd4493fa4e",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test049.png"
+    }
+  },
+  {
+    "name": "test050.png",
+    "path": "testsets/BSD68/test050.png",
+    "sha": "c0d24f8097990ed2411fd72d07ba8ba241881e29",
+    "size": 105215,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test050.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test050.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/c0d24f8097990ed2411fd72d07ba8ba241881e29",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test050.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test050.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/c0d24f8097990ed2411fd72d07ba8ba241881e29",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test050.png"
+    }
+  },
+  {
+    "name": "test051.png",
+    "path": "testsets/BSD68/test051.png",
+    "sha": "25e51506bc9bb451359bc53bc81bceae48cdd947",
+    "size": 100263,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test051.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test051.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/25e51506bc9bb451359bc53bc81bceae48cdd947",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test051.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test051.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/25e51506bc9bb451359bc53bc81bceae48cdd947",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test051.png"
+    }
+  },
+  {
+    "name": "test052.png",
+    "path": "testsets/BSD68/test052.png",
+    "sha": "92f4c9970ae012585986d704b7b7f8c45a130e01",
+    "size": 75037,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test052.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test052.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/92f4c9970ae012585986d704b7b7f8c45a130e01",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test052.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test052.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/92f4c9970ae012585986d704b7b7f8c45a130e01",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test052.png"
+    }
+  },
+  {
+    "name": "test053.png",
+    "path": "testsets/BSD68/test053.png",
+    "sha": "cc4a9c82399c589ac671e77836d6d6878b6537b0",
+    "size": 84780,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test053.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test053.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/cc4a9c82399c589ac671e77836d6d6878b6537b0",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test053.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test053.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/cc4a9c82399c589ac671e77836d6d6878b6537b0",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test053.png"
+    }
+  },
+  {
+    "name": "test054.png",
+    "path": "testsets/BSD68/test054.png",
+    "sha": "5160e4d4ae9369b26f349f3f97d7f0465a9bab70",
+    "size": 99295,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test054.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test054.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/5160e4d4ae9369b26f349f3f97d7f0465a9bab70",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test054.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test054.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/5160e4d4ae9369b26f349f3f97d7f0465a9bab70",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test054.png"
+    }
+  },
+  {
+    "name": "test055.png",
+    "path": "testsets/BSD68/test055.png",
+    "sha": "b7b4ad060b38d5cf390079a609d4a60040b2c930",
+    "size": 109501,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test055.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test055.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/b7b4ad060b38d5cf390079a609d4a60040b2c930",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test055.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test055.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/b7b4ad060b38d5cf390079a609d4a60040b2c930",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test055.png"
+    }
+  },
+  {
+    "name": "test056.png",
+    "path": "testsets/BSD68/test056.png",
+    "sha": "ee872cbc77e13a7001d686bd3efc19bbb904657c",
+    "size": 128715,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test056.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test056.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/ee872cbc77e13a7001d686bd3efc19bbb904657c",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test056.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test056.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/ee872cbc77e13a7001d686bd3efc19bbb904657c",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test056.png"
+    }
+  },
+  {
+    "name": "test057.png",
+    "path": "testsets/BSD68/test057.png",
+    "sha": "506c09ad6c11ccbb66ce936a9bbfb387072aec19",
+    "size": 89722,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test057.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test057.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/506c09ad6c11ccbb66ce936a9bbfb387072aec19",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test057.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test057.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/506c09ad6c11ccbb66ce936a9bbfb387072aec19",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test057.png"
+    }
+  },
+  {
+    "name": "test058.png",
+    "path": "testsets/BSD68/test058.png",
+    "sha": "a698c1be659c909b2522c4a442fcc887e228c687",
+    "size": 85432,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test058.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test058.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/a698c1be659c909b2522c4a442fcc887e228c687",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test058.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test058.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/a698c1be659c909b2522c4a442fcc887e228c687",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test058.png"
+    }
+  },
+  {
+    "name": "test059.png",
+    "path": "testsets/BSD68/test059.png",
+    "sha": "e9a95421610175032468bfe980dcff90974ae886",
+    "size": 88674,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test059.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test059.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/e9a95421610175032468bfe980dcff90974ae886",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test059.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test059.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/e9a95421610175032468bfe980dcff90974ae886",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test059.png"
+    }
+  },
+  {
+    "name": "test060.png",
+    "path": "testsets/BSD68/test060.png",
+    "sha": "e2ab328ffc6ab89254274241056564087db7763b",
+    "size": 82004,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test060.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test060.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/e2ab328ffc6ab89254274241056564087db7763b",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test060.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test060.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/e2ab328ffc6ab89254274241056564087db7763b",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test060.png"
+    }
+  },
+  {
+    "name": "test061.png",
+    "path": "testsets/BSD68/test061.png",
+    "sha": "c756795ddbe3d014bc870c42cc10d5541a1dc2f9",
+    "size": 88917,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test061.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test061.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/c756795ddbe3d014bc870c42cc10d5541a1dc2f9",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test061.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test061.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/c756795ddbe3d014bc870c42cc10d5541a1dc2f9",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test061.png"
+    }
+  },
+  {
+    "name": "test062.png",
+    "path": "testsets/BSD68/test062.png",
+    "sha": "df9d00608da73d471ee980f4d42846b1ca2aa773",
+    "size": 67675,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test062.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test062.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/df9d00608da73d471ee980f4d42846b1ca2aa773",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test062.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test062.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/df9d00608da73d471ee980f4d42846b1ca2aa773",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test062.png"
+    }
+  },
+  {
+    "name": "test063.png",
+    "path": "testsets/BSD68/test063.png",
+    "sha": "428e01f1e0754d62f53e7cc992c7418db337f17c",
+    "size": 110389,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test063.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test063.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/428e01f1e0754d62f53e7cc992c7418db337f17c",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test063.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test063.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/428e01f1e0754d62f53e7cc992c7418db337f17c",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test063.png"
+    }
+  },
+  {
+    "name": "test064.png",
+    "path": "testsets/BSD68/test064.png",
+    "sha": "ebf7555f36090723232743ea000ccdf1d2d2ef4f",
+    "size": 113069,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test064.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test064.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/ebf7555f36090723232743ea000ccdf1d2d2ef4f",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test064.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test064.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/ebf7555f36090723232743ea000ccdf1d2d2ef4f",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test064.png"
+    }
+  },
+  {
+    "name": "test065.png",
+    "path": "testsets/BSD68/test065.png",
+    "sha": "fd81cbb37cc889fc60aef888853c2597964dc0f2",
+    "size": 92319,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test065.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test065.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/fd81cbb37cc889fc60aef888853c2597964dc0f2",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test065.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test065.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/fd81cbb37cc889fc60aef888853c2597964dc0f2",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test065.png"
+    }
+  },
+  {
+    "name": "test066.png",
+    "path": "testsets/BSD68/test066.png",
+    "sha": "42feafc81bb429998d6c2e67a1c3b45974ffc415",
+    "size": 53766,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test066.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test066.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/42feafc81bb429998d6c2e67a1c3b45974ffc415",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test066.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test066.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/42feafc81bb429998d6c2e67a1c3b45974ffc415",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test066.png"
+    }
+  },
+  {
+    "name": "test067.png",
+    "path": "testsets/BSD68/test067.png",
+    "sha": "9a7cf3682cde6e01f9e7ab545c946e232ccc5ee5",
+    "size": 126563,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test067.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test067.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/9a7cf3682cde6e01f9e7ab545c946e232ccc5ee5",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test067.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test067.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/9a7cf3682cde6e01f9e7ab545c946e232ccc5ee5",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test067.png"
+    }
+  },
+  {
+    "name": "test068.png",
+    "path": "testsets/BSD68/test068.png",
+    "sha": "0c1048008d12593fc60cec20e6d1c2700312a77f",
+    "size": 98838,
+    "url": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test068.png?ref=master",
+    "html_url": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test068.png",
+    "git_url": "https://api.github.com/repos/cszn/DnCNN/git/blobs/0c1048008d12593fc60cec20e6d1c2700312a77f",
+    "download_url": "https://raw.githubusercontent.com/cszn/DnCNN/master/testsets/BSD68/test068.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/cszn/DnCNN/contents/testsets/BSD68/test068.png?ref=master",
+      "git": "https://api.github.com/repos/cszn/DnCNN/git/blobs/0c1048008d12593fc60cec20e6d1c2700312a77f",
+      "html": "https://github.com/cszn/DnCNN/blob/master/testsets/BSD68/test068.png"
+    }
+  }
+]

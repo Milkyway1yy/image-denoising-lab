@@ -1,0 +1,45 @@
+{
+  "study_sha256": "76df8ec6ae58d0843fc963f75b44dd57020db51ae7a4d3ceb307f3bf02b4f1f1",
+  "script_sha256": "1977f196bf41a6634c725b2ac076fa879895691a485b72bd7bd438847e09accd",
+  "data_sha256": {
+    "train_val": "e950cc7ced5066ea4fdad3466db6697b07c092609370c11c1db22d26ce242b6c",
+    "bsd68": "484f8a4f41ed8f066e7fe3a084f99810c0c3a226978aeacca5f0e02f8aa7f7b8"
+  },
+  "ssim": {
+    "data_range": 1.0,
+    "gaussian_weights": true,
+    "sigma": 1.5,
+    "win_size": 11,
+    "use_sample_covariance": false,
+    "K1": 0.01,
+    "K2": 0.03,
+    "channel_axis": null
+  },
+  "sigmas": [
+    0,
+    5,
+    10,
+    15,
+    25,
+    35,
+    50,
+    75
+  ],
+  "methods": [
+    "input",
+    "gaussian",
+    "fixed_raw",
+    "fixed_cal",
+    "mixed_raw",
+    "mixed_cal"
+  ],
+  "shared_noise_seed": 1234,
+  "checkpoint_rule": "final9000, before/after same prescribed train-only BN recalibration",
+  "split_order": [
+    "val",
+    "bsd68"
+  ],
+  "test_gate": "all3 final raw and calibrated model pairs must exist and be sealed",
+  "version": "raw floats; no clipping, quantization or GT correction; per-image scores then mean",
+  "display": "only seed2027; first BSD68 filename; fixed center96; sigma5,25,75"
+}

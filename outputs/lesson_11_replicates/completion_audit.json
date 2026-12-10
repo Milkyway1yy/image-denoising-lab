@@ -1,0 +1,29 @@
+{
+  "rows": 15552,
+  "rows_per_seed": 5184,
+  "validation_images": 40,
+  "test_images": 68,
+  "sigmas": [
+    0,
+    5,
+    10,
+    15,
+    25,
+    35,
+    50,
+    75
+  ],
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "unique_complete_groups": true,
+  "frozen_sources_and_weights_unchanged": true,
+  "baselines_identical_across_seeds": true,
+  "distinct_initializations_verified": true,
+  "new_training_and_calibration_audits_checked": true,
+  "per_image_means_and_seed_sd_verified": true,
+  "saved_example_metrics_reproduced": true,
+  "verifier_sha256": "f48af079277525a64422e191ba1729bdd76277d28820bd60031567e3e0b06fab"
+}

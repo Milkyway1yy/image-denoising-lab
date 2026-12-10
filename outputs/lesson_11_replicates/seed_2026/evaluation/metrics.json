@@ -1,0 +1,777 @@
+{
+  "summary": [
+    {
+      "split": "val",
+      "seed": 2026,
+      "sigma": 0,
+      "images": 40,
+      "input": {
+        "psnr_db": null,
+        "ssim": 1.0,
+        "absolute_mean_error": 0.0,
+        "squared_bias_fraction_of_mse": 0.0
+      },
+      "gaussian": {
+        "psnr_db": 26.74148681208904,
+        "ssim": 0.8192838920407552,
+        "absolute_mean_error": 7.134992613879841e-17,
+        "squared_bias_fraction_of_mse": 3.9477714969617885e-30
+      },
+      "fixed_raw": {
+        "psnr_db": 28.775133646072653,
+        "ssim": 0.7937772618807366,
+        "absolute_mean_error": 0.0008276687413321111,
+        "squared_bias_fraction_of_mse": 0.0017270347092718636
+      },
+      "fixed_cal": {
+        "psnr_db": 29.22712343040921,
+        "ssim": 0.817443681222484,
+        "absolute_mean_error": 0.001005579119982244,
+        "squared_bias_fraction_of_mse": 0.002490740178242328
+      },
+      "mixed_raw": {
+        "psnr_db": 25.3160594097525,
+        "ssim": 0.9579804559723293,
+        "absolute_mean_error": 0.04448957762349739,
+        "squared_bias_fraction_of_mse": 0.592131486001532
+      },
+      "mixed_cal": {
+        "psnr_db": 35.4933751225574,
+        "ssim": 0.9864329752020428,
+        "absolute_mean_error": 0.009277603695986694,
+        "squared_bias_fraction_of_mse": 0.3035084290607658
+      },
+      "fixed_cal_gain_db": 0.4519897843365577,
+      "fixed_cal_improved_images": 40,
+      "fixed_cal_better_than_input_images": 0,
+      "mixed_cal_gain_db": 10.177315712804901,
+      "mixed_cal_improved_images": 40,
+      "mixed_cal_better_than_input_images": 0
+    },
+    {
+      "split": "val",
+      "seed": 2026,
+      "sigma": 5,
+      "images": 40,
+      "input": {
+        "psnr_db": 34.1473306568909,
+        "ssim": 0.8952011802961677,
+        "absolute_mean_error": 6.84815287046643e-05,
+        "squared_bias_fraction_of_mse": 1.8251532454670898e-05
+      },
+      "gaussian": {
+        "psnr_db": 26.624555820910416,
+        "ssim": 0.8110245694524675,
+        "absolute_mean_error": 6.848152870468063e-05,
+        "squared_bias_fraction_of_mse": 4.5348480601707835e-06
+      },
+      "fixed_raw": {
+        "psnr_db": 28.771146719843056,
+        "ssim": 0.7942014027065666,
+        "absolute_mean_error": 0.0008380889362802176,
+        "squared_bias_fraction_of_mse": 0.0015791155220948485
+      },
+      "fixed_cal": {
+        "psnr_db": 29.17261367592248,
+        "ssim": 0.8147355545059568,
+        "absolute_mean_error": 0.0010229899048231066,
+        "squared_bias_fraction_of_mse": 0.0023231531179956
+      },
+      "mixed_raw": {
+        "psnr_db": 27.882921490309343,
+        "ssim": 0.9401465427153951,
+        "absolute_mean_error": 0.027287874145164454,
+        "squared_bias_fraction_of_mse": 0.3911602656699148
+      },
+      "mixed_cal": {
+        "psnr_db": 34.53790224671096,
+        "ssim": 0.9570300229648205,
+        "absolute_mean_error": 0.00572463109285722,
+        "squared_bias_fraction_of_mse": 0.1040560617246025
+      },
+      "fixed_cal_gain_db": 0.4014669560794246,
+      "fixed_cal_improved_images": 40,
+      "fixed_cal_better_than_input_images": 3,
+      "mixed_cal_gain_db": 6.654980756401621,
+      "mixed_cal_improved_images": 40,
+      "mixed_cal_better_than_input_images": 20
+    },
+    {
+      "split": "val",
+      "seed": 2026,
+      "sigma": 10,
+      "images": 40,
+      "input": {
+        "psnr_db": 28.126730737031558,
+        "ssim": 0.7327826137353616,
+        "absolute_mean_error": 0.00013696305051962555,
+        "squared_bias_fraction_of_mse": 1.8251532584691418e-05
+      },
+      "gaussian": {
+        "psnr_db": 26.327073442857557,
+        "ssim": 0.7883239376039194,
+        "absolute_mean_error": 0.00013696305051964195,
+        "squared_bias_fraction_of_mse": 1.6084022540007327e-05
+      },
+      "fixed_raw": {
+        "psnr_db": 28.79321898875237,
+        "ssim": 0.7989498800681992,
+        "absolute_mean_error": 0.0008662482399208165,
+        "squared_bias_fraction_of_mse": 0.0014692035826336842
+      },
+      "fixed_cal": {
+        "psnr_db": 29.12689251241444,
+        "ssim": 0.8153889849179787,
+        "absolute_mean_error": 0.0010442312548474557,
+        "squared_bias_fraction_of_mse": 0.002107155665554563
+      },
+      "mixed_raw": {
+        "psnr_db": 30.524251710379822,
+        "ssim": 0.9129092631364845,
+        "absolute_mean_error": 0.009754475049489647,
+        "squared_bias_fraction_of_mse": 0.10673180584030098
+      },
+      "mixed_cal": {
+        "psnr_db": 32.2446969755034,
+        "ssim": 0.9164985581505466,
+        "absolute_mean_error": 0.002928897181577095,
+        "squared_bias_fraction_of_mse": 0.01767269827088063
+      },
+      "fixed_cal_gain_db": 0.33367352366207115,
+      "fixed_cal_improved_images": 40,
+      "fixed_cal_better_than_input_images": 22,
+      "mixed_cal_gain_db": 1.7204452651235798,
+      "mixed_cal_improved_images": 40,
+      "mixed_cal_better_than_input_images": 39
+    },
+    {
+      "split": "val",
+      "seed": 2026,
+      "sigma": 15,
+      "images": 40,
+      "input": {
+        "psnr_db": 24.604905810339403,
+        "ssim": 0.6044444998671666,
+        "absolute_mean_error": 0.00020544455803291729,
+        "squared_bias_fraction_of_mse": 1.8251531559103854e-05
+      },
+      "gaussian": {
+        "psnr_db": 25.91931231412466,
+        "ssim": 0.7555777768027053,
+        "absolute_mean_error": 0.00020544455803293368,
+        "squared_bias_fraction_of_mse": 3.124520012501349e-05
+      },
+      "fixed_raw": {
+        "psnr_db": 28.808347058045786,
+        "ssim": 0.8079635430806918,
+        "absolute_mean_error": 0.0009111698909492353,
+        "squared_bias_fraction_of_mse": 0.0013254891055594624
+      },
+      "fixed_cal": {
+        "psnr_db": 29.058725479882025,
+        "ssim": 0.8199028989250401,
+        "absolute_mean_error": 0.001068381380615684,
+        "squared_bias_fraction_of_mse": 0.0018483574957411423
+      },
+      "mixed_raw": {
+        "psnr_db": 30.00964687615031,
+        "ssim": 0.8743928315501357,
+        "absolute_mean_error": 0.004133663014840963,
+        "squared_bias_fraction_of_mse": 0.020232485060354542
+      },
+      "mixed_cal": {
+        "psnr_db": 30.22025261488331,
+        "ssim": 0.8742515818237878,
+        "absolute_mean_error": 0.0026157400818366664,
+        "squared_bias_fraction_of_mse": 0.009006912468449091
+      },
+      "fixed_cal_gain_db": 0.2503784218362384,
+      "fixed_cal_improved_images": 39,
+      "fixed_cal_better_than_input_images": 39,
+      "mixed_cal_gain_db": 0.21060573873300115,
+      "mixed_cal_improved_images": 35,
+      "mixed_cal_better_than_input_images": 40
+    },
+    {
+      "split": "val",
+      "seed": 2026,
+      "sigma": 25,
+      "images": 40,
+      "input": {
+        "psnr_db": 20.167930727023343,
+        "ssim": 0.4335934405690443,
+        "absolute_mean_error": 0.0003424076130849031,
+        "squared_bias_fraction_of_mse": 1.8251531639282614e-05
+      },
+      "gaussian": {
+        "psnr_db": 24.93869185627387,
+        "ssim": 0.677381791956987,
+        "absolute_mean_error": 0.0003424076130849194,
+        "squared_bias_fraction_of_mse": 6.381640463930854e-05
+      },
+      "fixed_raw": {
+        "psnr_db": 28.043209047041124,
+        "ssim": 0.8158920193746519,
+        "absolute_mean_error": 0.0011388597190178887,
+        "squared_bias_fraction_of_mse": 0.0012094464093005725
+      },
+      "fixed_cal": {
+        "psnr_db": 27.978670455475992,
+        "ssim": 0.8118246628308935,
+        "absolute_mean_error": 0.0012313178255390534,
+        "squared_bias_fraction_of_mse": 0.0013363030622867294
+      },
+      "mixed_raw": {
+        "psnr_db": 27.670430479532662,
+        "ssim": 0.796556336291516,
+        "absolute_mean_error": 0.0030202222676844587,
+        "squared_bias_fraction_of_mse": 0.006678296007876576
+      },
+      "mixed_cal": {
+        "psnr_db": 27.672767618389912,
+        "ssim": 0.7954239420036474,
+        "absolute_mean_error": 0.00296757892032483,
+        "squared_bias_fraction_of_mse": 0.006530589836919523
+      },
+      "fixed_cal_gain_db": -0.06453859156513175,
+      "fixed_cal_improved_images": 8,
+      "fixed_cal_better_than_input_images": 40,
+      "mixed_cal_gain_db": 0.002337138857249954,
+      "mixed_cal_improved_images": 17,
+      "mixed_cal_better_than_input_images": 40
+    },
+    {
+      "split": "val",
+      "seed": 2026,
+      "sigma": 35,
+      "images": 40,
+      "input": {
+        "psnr_db": 17.24536973225764,
+        "ssim": 0.3267212297329669,
+        "absolute_mean_error": 0.0004793706504719865,
+        "squared_bias_fraction_of_mse": 1.8251529512963874e-05
+      },
+      "gaussian": {
+        "psnr_db": 23.879121265362407,
+        "ssim": 0.5998343112287057,
+        "absolute_mean_error": 0.00047937065047200277,
+        "squared_bias_fraction_of_mse": 9.307028429630232e-05
+      },
+      "fixed_raw": {
+        "psnr_db": 22.615048325494712,
+        "ssim": 0.5336971615671426,
+        "absolute_mean_error": 0.0012851613374980472,
+        "squared_bias_fraction_of_mse": 0.00046750442493669097
+      },
+      "fixed_cal": {
+        "psnr_db": 22.34382578747482,
+        "ssim": 0.5197462591205694,
+        "absolute_mean_error": 0.0012970409538268282,
+        "squared_bias_fraction_of_mse": 0.0004298192835697265
+      },
+      "mixed_raw": {
+        "psnr_db": 26.03728869779235,
+        "ssim": 0.727427541565154,
+        "absolute_mean_error": 0.0032073256916190993,
+        "squared_bias_fraction_of_mse": 0.005235022238963915
+      },
+      "mixed_cal": {
+        "psnr_db": 26.0580771483015,
+        "ssim": 0.7276481385493871,
+        "absolute_mean_error": 0.003226835356105441,
+        "squared_bias_fraction_of_mse": 0.0053530437321881
+      },
+      "fixed_cal_gain_db": -0.2712225380198916,
+      "fixed_cal_improved_images": 0,
+      "fixed_cal_better_than_input_images": 40,
+      "mixed_cal_gain_db": 0.020788450509151346,
+      "mixed_cal_improved_images": 29,
+      "mixed_cal_better_than_input_images": 40
+    },
+    {
+      "split": "val",
+      "seed": 2026,
+      "sigma": 50,
+      "images": 40,
+      "input": {
+        "psnr_db": 14.147330814064537,
+        "ssim": 0.22644984510711005,
+        "absolute_mean_error": 0.0006848152220034671,
+        "squared_bias_fraction_of_mse": 1.825152870596385e-05
+      },
+      "gaussian": {
+        "psnr_db": 22.314637976201197,
+        "ssim": 0.5004935377302375,
+        "absolute_mean_error": 0.0006848152220034834,
+        "squared_bias_fraction_of_mse": 0.00012682350914977063
+      },
+      "fixed_raw": {
+        "psnr_db": 16.845689839953753,
+        "ssim": 0.3009411961872175,
+        "absolute_mean_error": 0.0014913867689881695,
+        "squared_bias_fraction_of_mse": 0.00015389971734751343
+      },
+      "fixed_cal": {
+        "psnr_db": 16.735809993837734,
+        "ssim": 0.2979088131913668,
+        "absolute_mean_error": 0.0015019445839643596,
+        "squared_bias_fraction_of_mse": 0.00015002858265615826
+      },
+      "mixed_raw": {
+        "psnr_db": 24.135326929862337,
+        "ssim": 0.6270123390456763,
+        "absolute_mean_error": 0.003417359560084915,
+        "squared_bias_fraction_of_mse": 0.003746983809014088
+      },
+      "mixed_cal": {
+        "psnr_db": 24.20578618653646,
+        "ssim": 0.6309808052909612,
+        "absolute_mean_error": 0.0034836355194041253,
+        "squared_bias_fraction_of_mse": 0.003980023794556119
+      },
+      "fixed_cal_gain_db": -0.10987984611601931,
+      "fixed_cal_improved_images": 0,
+      "fixed_cal_better_than_input_images": 40,
+      "mixed_cal_gain_db": 0.07045925667412334,
+      "mixed_cal_improved_images": 34,
+      "mixed_cal_better_than_input_images": 40
+    },
+    {
+      "split": "val",
+      "seed": 2026,
+      "sigma": 75,
+      "images": 40,
+      "input": {
+        "psnr_db": 10.62550541214475,
+        "ssim": 0.13588712346005855,
+        "absolute_mean_error": 0.0010272228531755024,
+        "squared_bias_fraction_of_mse": 1.825152734544763e-05
+      },
+      "gaussian": {
+        "psnr_db": 19.97936354022047,
+        "ssim": 0.37983105794121175,
+        "absolute_mean_error": 0.0010272228531755187,
+        "squared_bias_fraction_of_mse": 0.00016146635255094664
+      },
+      "fixed_raw": {
+        "psnr_db": 12.273400716590256,
+        "ssim": 0.16855180020463012,
+        "absolute_mean_error": 0.002232767559189619,
+        "squared_bias_fraction_of_mse": 0.00011525043090025537
+      },
+      "fixed_cal": {
+        "psnr_db": 12.245787927192042,
+        "ssim": 0.1680870643557899,
+        "absolute_mean_error": 0.0022531447151083774,
+        "squared_bias_fraction_of_mse": 0.00011590915805210318
+      },
+      "mixed_raw": {
+        "psnr_db": 20.520376278551016,
+        "ssim": 0.4178408009278661,
+        "absolute_mean_error": 0.003729270314446178,
+        "squared_bias_fraction_of_mse": 0.0019331985882422437
+      },
+      "mixed_cal": {
+        "psnr_db": 20.68825017608656,
+        "ssim": 0.4256914757242617,
+        "absolute_mean_error": 0.0038643575779343437,
+        "squared_bias_fraction_of_mse": 0.0021494200404048825
+      },
+      "fixed_cal_gain_db": -0.027612789398213877,
+      "fixed_cal_improved_images": 0,
+      "fixed_cal_better_than_input_images": 40,
+      "mixed_cal_gain_db": 0.16787389753554294,
+      "mixed_cal_improved_images": 40,
+      "mixed_cal_better_than_input_images": 40
+    },
+    {
+      "split": "bsd68",
+      "seed": 2026,
+      "sigma": 0,
+      "images": 68,
+      "input": {
+        "psnr_db": null,
+        "ssim": 1.0,
+        "absolute_mean_error": 0.0,
+        "squared_bias_fraction_of_mse": 0.0
+      },
+      "gaussian": {
+        "psnr_db": 28.297074409366243,
+        "ssim": 0.8396164822357676,
+        "absolute_mean_error": 6.926932267291646e-17,
+        "squared_bias_fraction_of_mse": 5.096726177782722e-30
+      },
+      "fixed_raw": {
+        "psnr_db": 29.100228424707705,
+        "ssim": 0.7796365595622736,
+        "absolute_mean_error": 0.001016057655566958,
+        "squared_bias_fraction_of_mse": 0.0012973563088437123
+      },
+      "fixed_cal": {
+        "psnr_db": 29.54987626090216,
+        "ssim": 0.8050524487900482,
+        "absolute_mean_error": 0.001187839769212511,
+        "squared_bias_fraction_of_mse": 0.001959734006590945
+      },
+      "mixed_raw": {
+        "psnr_db": 24.83530951029379,
+        "ssim": 0.9556463330470905,
+        "absolute_mean_error": 0.04699032934666131,
+        "squared_bias_fraction_of_mse": 0.6211656402856442
+      },
+      "mixed_cal": {
+        "psnr_db": 35.705156905120226,
+        "ssim": 0.9857419713414163,
+        "absolute_mean_error": 0.009451360813298717,
+        "squared_bias_fraction_of_mse": 0.32408536828835705
+      },
+      "fixed_cal_gain_db": 0.4496478361944547,
+      "fixed_cal_improved_images": 68,
+      "fixed_cal_better_than_input_images": 0,
+      "mixed_cal_gain_db": 10.869847394826436,
+      "mixed_cal_improved_images": 68,
+      "mixed_cal_better_than_input_images": 0
+    },
+    {
+      "split": "bsd68",
+      "seed": 2026,
+      "sigma": 5,
+      "images": 68,
+      "input": {
+        "psnr_db": 34.15130022031835,
+        "ssim": 0.8824033550394526,
+        "absolute_mean_error": 4.28533099155084e-05,
+        "squared_bias_fraction_of_mse": 8.265033306151192e-06
+      },
+      "gaussian": {
+        "psnr_db": 28.167912054038243,
+        "ssim": 0.8304232278908706,
+        "absolute_mean_error": 4.285330991551167e-05,
+        "squared_bias_fraction_of_mse": 3.331331888098846e-06
+      },
+      "fixed_raw": {
+        "psnr_db": 29.108944960153117,
+        "ssim": 0.7794209254917712,
+        "absolute_mean_error": 0.0010263509974766886,
+        "squared_bias_fraction_of_mse": 0.001283522444046633
+      },
+      "fixed_cal": {
+        "psnr_db": 29.51895846079117,
+        "ssim": 0.8018450705238089,
+        "absolute_mean_error": 0.001207431736756157,
+        "squared_bias_fraction_of_mse": 0.0019509848126892423
+      },
+      "mixed_raw": {
+        "psnr_db": 27.95483775591406,
+        "ssim": 0.9342056162535525,
+        "absolute_mean_error": 0.02710242405364738,
+        "squared_bias_fraction_of_mse": 0.4047824356698862
+      },
+      "mixed_cal": {
+        "psnr_db": 35.04316600645499,
+        "ssim": 0.9512565350119132,
+        "absolute_mean_error": 0.005475215265023801,
+        "squared_bias_fraction_of_mse": 0.10313467343211478
+      },
+      "fixed_cal_gain_db": 0.4100135006380512,
+      "fixed_cal_improved_images": 68,
+      "fixed_cal_better_than_input_images": 4,
+      "mixed_cal_gain_db": 7.088328250540929,
+      "mixed_cal_improved_images": 68,
+      "mixed_cal_better_than_input_images": 47
+    },
+    {
+      "split": "bsd68",
+      "seed": 2026,
+      "sigma": 10,
+      "images": 68,
+      "input": {
+        "psnr_db": 28.13070030276379,
+        "ssim": 0.7010026690894068,
+        "absolute_mean_error": 8.570663368977463e-05,
+        "squared_bias_fraction_of_mse": 8.265035629340403e-06
+      },
+      "gaussian": {
+        "psnr_db": 27.81652339477854,
+        "ssim": 0.8049492215563779,
+        "absolute_mean_error": 8.570663368977788e-05,
+        "squared_bias_fraction_of_mse": 1.1634736979294336e-05
+      },
+      "fixed_raw": {
+        "psnr_db": 29.153129164320646,
+        "ssim": 0.7832732441609236,
+        "absolute_mean_error": 0.0010400384257200324,
+        "squared_bias_fraction_of_mse": 0.0012972299754290964
+      },
+      "fixed_cal": {
+        "psnr_db": 29.50066896999137,
+        "ssim": 0.8015578905978987,
+        "absolute_mean_error": 0.001211551590147397,
+        "squared_bias_fraction_of_mse": 0.0018884740589854199
+      },
+      "mixed_raw": {
+        "psnr_db": 31.25131721611526,
+        "ssim": 0.9019820070601561,
+        "absolute_mean_error": 0.00839680536035504,
+        "squared_bias_fraction_of_mse": 0.09267782910480594
+      },
+      "mixed_cal": {
+        "psnr_db": 32.73831077389093,
+        "ssim": 0.9049856930608335,
+        "absolute_mean_error": 0.002664550959303813,
+        "squared_bias_fraction_of_mse": 0.015278273210672174
+      },
+      "fixed_cal_gain_db": 0.3475398056707242,
+      "fixed_cal_improved_images": 68,
+      "fixed_cal_better_than_input_images": 46,
+      "mixed_cal_gain_db": 1.4869935577756692,
+      "mixed_cal_improved_images": 68,
+      "mixed_cal_better_than_input_images": 68
+    },
+    {
+      "split": "bsd68",
+      "seed": 2026,
+      "sigma": 15,
+      "images": 68,
+      "input": {
+        "psnr_db": 24.60887537153981,
+        "ssim": 0.5604976204301362,
+        "absolute_mean_error": 0.00012855992729921686,
+        "squared_bias_fraction_of_mse": 8.26503423208214e-06
+      },
+      "gaussian": {
+        "psnr_db": 27.315737796456773,
+        "ssim": 0.7681518438456656,
+        "absolute_mean_error": 0.0001285599272992201,
+        "squared_bias_fraction_of_mse": 2.1809482478780877e-05
+      },
+      "fixed_raw": {
+        "psnr_db": 29.208405503394857,
+        "ssim": 0.7912332628088881,
+        "absolute_mean_error": 0.0010521542104303173,
+        "squared_bias_fraction_of_mse": 0.0013009681469400203
+      },
+      "fixed_cal": {
+        "psnr_db": 29.47506030437142,
+        "ssim": 0.804738511672899,
+        "absolute_mean_error": 0.0011998352188380649,
+        "squared_bias_fraction_of_mse": 0.0017756979224806328
+      },
+      "mixed_raw": {
+        "psnr_db": 30.64113118075725,
+        "ssim": 0.860583379499563,
+        "absolute_mean_error": 0.0034319834609201926,
+        "squared_bias_fraction_of_mse": 0.01523039425249602
+      },
+      "mixed_cal": {
+        "psnr_db": 30.75708214221858,
+        "ssim": 0.8603611750053366,
+        "absolute_mean_error": 0.002590149840697274,
+        "squared_bias_fraction_of_mse": 0.009394883095259257
+      },
+      "fixed_cal_gain_db": 0.26665480097656413,
+      "fixed_cal_improved_images": 67,
+      "fixed_cal_better_than_input_images": 68,
+      "mixed_cal_gain_db": 0.11595096146132988,
+      "mixed_cal_improved_images": 65,
+      "mixed_cal_better_than_input_images": 68
+    },
+    {
+      "split": "bsd68",
+      "seed": 2026,
+      "sigma": 25,
+      "images": 68,
+      "input": {
+        "psnr_db": 20.171900292585427,
+        "ssim": 0.38186214843225175,
+        "absolute_mean_error": 0.0002142665650120276,
+        "squared_bias_fraction_of_mse": 8.265034589646485e-06
+      },
+      "gaussian": {
+        "psnr_db": 26.10119424609408,
+        "ssim": 0.6804192546555758,
+        "absolute_mean_error": 0.00021426656501203088,
+        "squared_bias_fraction_of_mse": 4.0584271011021834e-05
+      },
+      "fixed_raw": {
+        "psnr_db": 28.63792191849395,
+        "ssim": 0.8003809964377179,
+        "absolute_mean_error": 0.001217386012775162,
+        "squared_bias_fraction_of_mse": 0.0013788469318624255
+      },
+      "fixed_cal": {
+        "psnr_db": 28.578877337682393,
+        "ssim": 0.7965756129708954,
+        "absolute_mean_error": 0.0012954533732804062,
+        "squared_bias_fraction_of_mse": 0.0015063562789480603
+      },
+      "mixed_raw": {
+        "psnr_db": 28.33460575726962,
+        "ssim": 0.7833870596602639,
+        "absolute_mean_error": 0.002992122358523684,
+        "squared_bias_fraction_of_mse": 0.0072141208845752135
+      },
+      "mixed_cal": {
+        "psnr_db": 28.33878799980971,
+        "ssim": 0.7823310960321984,
+        "absolute_mean_error": 0.0029779905807537695,
+        "squared_bias_fraction_of_mse": 0.007159674223511934
+      },
+      "fixed_cal_gain_db": -0.059044580811558944,
+      "fixed_cal_improved_images": 7,
+      "fixed_cal_better_than_input_images": 68,
+      "mixed_cal_gain_db": 0.004182242540089476,
+      "mixed_cal_improved_images": 39,
+      "mixed_cal_better_than_input_images": 68
+    },
+    {
+      "split": "bsd68",
+      "seed": 2026,
+      "sigma": 35,
+      "images": 68,
+      "input": {
+        "psnr_db": 17.249339295167406,
+        "ssim": 0.27719548896936796,
+        "absolute_mean_error": 0.00029997320577277483,
+        "squared_bias_fraction_of_mse": 8.26503475821569e-06
+      },
+      "gaussian": {
+        "psnr_db": 24.820622886155768,
+        "ssim": 0.594000922424403,
+        "absolute_mean_error": 0.00029997320577277814,
+        "squared_bias_fraction_of_mse": 5.457331358935566e-05
+      },
+      "fixed_raw": {
+        "psnr_db": 22.82360629640521,
+        "ssim": 0.49193227054173017,
+        "absolute_mean_error": 0.0013025220735636447,
+        "squared_bias_fraction_of_mse": 0.00038965770599911563
+      },
+      "fixed_cal": {
+        "psnr_db": 22.5302535046046,
+        "ssim": 0.47674336043626986,
+        "absolute_mean_error": 0.0013043825227109797,
+        "squared_bias_fraction_of_mse": 0.00035791743622721204
+      },
+      "mixed_raw": {
+        "psnr_db": 26.799534657201097,
+        "ssim": 0.7166348281117209,
+        "absolute_mean_error": 0.0032172622590043165,
+        "squared_bias_fraction_of_mse": 0.005911446395340133
+      },
+      "mixed_cal": {
+        "psnr_db": 26.826807582628618,
+        "ssim": 0.7173214868086345,
+        "absolute_mean_error": 0.003242488079980256,
+        "squared_bias_fraction_of_mse": 0.006055839739795686
+      },
+      "fixed_cal_gain_db": -0.2933527918006078,
+      "fixed_cal_improved_images": 0,
+      "fixed_cal_better_than_input_images": 68,
+      "mixed_cal_gain_db": 0.027272925427521244,
+      "mixed_cal_improved_images": 56,
+      "mixed_cal_better_than_input_images": 68
+    },
+    {
+      "split": "bsd68",
+      "seed": 2026,
+      "sigma": 50,
+      "images": 68,
+      "input": {
+        "psnr_db": 14.15130037728182,
+        "ssim": 0.1849468643858398,
+        "absolute_mean_error": 0.00042853315515681533,
+        "squared_bias_fraction_of_mse": 8.265035315597284e-06
+      },
+      "gaussian": {
+        "psnr_db": 23.003233627614833,
+        "ssim": 0.484856201721069,
+        "absolute_mean_error": 0.0004285331551568185,
+        "squared_bias_fraction_of_mse": 6.84829015695874e-05
+      },
+      "fixed_raw": {
+        "psnr_db": 16.859683155679594,
+        "ssim": 0.25463723181541853,
+        "absolute_mean_error": 0.0014622899641766561,
+        "squared_bias_fraction_of_mse": 0.00011973579921712684
+      },
+      "fixed_cal": {
+        "psnr_db": 16.748009131902116,
+        "ssim": 0.25161649956274995,
+        "absolute_mean_error": 0.00147364266715085,
+        "squared_bias_fraction_of_mse": 0.00011788558297989758
+      },
+      "mixed_raw": {
+        "psnr_db": 24.959917239958074,
+        "ssim": 0.6158480532903212,
+        "absolute_mean_error": 0.003426851544598577,
+        "squared_bias_fraction_of_mse": 0.004325012058813508
+      },
+      "mixed_cal": {
+        "psnr_db": 25.044489455107012,
+        "ssim": 0.6208099740650841,
+        "absolute_mean_error": 0.0035022429513142986,
+        "squared_bias_fraction_of_mse": 0.004625130346383868
+      },
+      "fixed_cal_gain_db": -0.11167402377747848,
+      "fixed_cal_improved_images": 0,
+      "fixed_cal_better_than_input_images": 68,
+      "mixed_cal_gain_db": 0.08457221514893831,
+      "mixed_cal_improved_images": 68,
+      "mixed_cal_better_than_input_images": 68
+    },
+    {
+      "split": "bsd68",
+      "seed": 2026,
+      "sigma": 75,
+      "images": 68,
+      "input": {
+        "psnr_db": 10.629474974622038,
+        "ssim": 0.10696561162916363,
+        "absolute_mean_error": 0.0006427997617687806,
+        "squared_bias_fraction_of_mse": 8.265035297763577e-06
+      },
+      "gaussian": {
+        "psnr_db": 20.41670131437871,
+        "ssim": 0.3559628754311275,
+        "absolute_mean_error": 0.0006427997617687839,
+        "squared_bias_fraction_of_mse": 8.119879686749613e-05
+      },
+      "fixed_raw": {
+        "psnr_db": 12.271024728460599,
+        "ssim": 0.13506743833888354,
+        "absolute_mean_error": 0.0021953912553382745,
+        "squared_bias_fraction_of_mse": 9.29853810939026e-05
+      },
+      "fixed_cal": {
+        "psnr_db": 12.244057493185203,
+        "ssim": 0.13463572639098664,
+        "absolute_mean_error": 0.0022153381291596967,
+        "squared_bias_fraction_of_mse": 9.385512974141355e-05
+      },
+      "mixed_raw": {
+        "psnr_db": 21.12972907794594,
+        "ssim": 0.39242018490993524,
+        "absolute_mean_error": 0.003743576184912485,
+        "squared_bias_fraction_of_mse": 0.002024760888543567
+      },
+      "mixed_cal": {
+        "psnr_db": 21.324952457077455,
+        "ssim": 0.40159388802338775,
+        "absolute_mean_error": 0.003894659843774448,
+        "squared_bias_fraction_of_mse": 0.002293544891286502
+      },
+      "fixed_cal_gain_db": -0.02696723527539646,
+      "fixed_cal_improved_images": 0,
+      "fixed_cal_better_than_input_images": 68,
+      "mixed_cal_gain_db": 0.19522337913151588,
+      "mixed_cal_improved_images": 68,
+      "mixed_cal_better_than_input_images": 68
+    }
+  ],
+  "seed": 2026,
+  "rows": 5184,
+  "weights_and_states_unchanged": true,
+  "seal_sha256": "2408060fc119c08fa6e627142afeafe59c52a5731cabd840d17789f92a0394b8",
+  "null_note": "sigma0 input PSNR infinity is null"
+}

@@ -1,0 +1,19 @@
+{
+  "evaluation_plan_sha256": "0f80c24581d7088b1575f84f4c73ce30a438d901b09260153c51920ce064d86e",
+  "weights": {
+    "2026": {
+      "raw": "2db38c73592964a3b2e8041a08d6a9e18be010ca41dff744870d32fb1064fa2f",
+      "cal": "83a967551acb4b0eeae556f583cb33b08f4c272595c990dcfa2b6e410a506ff1"
+    },
+    "2027": {
+      "raw": "ce146ffdaa296f32f38678d11b1931dd28f4fae8eb969ebaaabbd94d6122e65e",
+      "cal": "5c9798da9b91c61784570551f2a2c0a4d93074dcbe40498547004b422239adb6"
+    },
+    "2028": {
+      "raw": "13a43ad50ae02c8b8795050570b5d3fc189bb6fba1406e5a77c6692b98ef0ef9",
+      "cal": "e8b878aa9e9b60439d7b6a08a043e19a99410df1d92ca5fa157d898372c24dba"
+    }
+  },
+  "all_models_complete_before_test": true,
+  "raw_cal_parameters_equal": true
+}

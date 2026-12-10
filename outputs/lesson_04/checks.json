@@ -1,0 +1,21 @@
+{
+  "train_images": 360,
+  "val_images": 40,
+  "test_images_reserved": 12,
+  "batch_shape": [
+    8,
+    1,
+    40,
+    40
+  ],
+  "batches_per_epoch": 45,
+  "patch_size": 40,
+  "batch_noise_std_255_scale": 24.799654260277748,
+  "validation_noise_repeatable": true,
+  "training_noise_changes": true,
+  "full_image_validation": true,
+  "finite_forward_and_gradients": true,
+  "training_updates_performed": 0,
+  "test_set_model_evaluations": 0,
+  "dataset_manifest_sha256": "e950cc7ced5066ea4fdad3466db6697b07c092609370c11c1db22d26ce242b6c"
+}

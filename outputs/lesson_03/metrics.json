@@ -1,0 +1,60 @@
+{
+  "scope": "synthetic teaching experiment, not paper reproduction",
+  "train_images": 64,
+  "validation_images": 12,
+  "image_size": [
+    40,
+    40
+  ],
+  "steps": 200,
+  "batch_size": 8,
+  "learning_rate": 0.001,
+  "sigma": 25,
+  "device": "cpu",
+  "torch_version": "2.14.1",
+  "metric_protocol": "pooled MSE over 12 fixed validation images, raw floats, peak 1, no crop or clipping; PSNR derived from pooled MSE",
+  "parameter_count": 556097,
+  "noisy_baseline": {
+    "mse": 0.009691244922578335,
+    "psnr_db": 20.136204305572527
+  },
+  "random_model": {
+    "mse": 0.009703125804662704,
+    "psnr_db": 20.130883377920483
+  },
+  "trained_model": {
+    "mse": 0.0030628936365246773,
+    "psnr_db": 25.138680844446387
+  },
+  "validation_history": [
+    {
+      "step": 0,
+      "mse": 0.009703125804662704,
+      "psnr_db": 20.130883377920483
+    },
+    {
+      "step": 50,
+      "mse": 0.009103999473154545,
+      "psnr_db": 20.40767776081482
+    },
+    {
+      "step": 100,
+      "mse": 0.0052830991335213184,
+      "psnr_db": 22.771112400158152
+    },
+    {
+      "step": 150,
+      "mse": 0.003644420299679041,
+      "psnr_db": 24.38371542976367
+    },
+    {
+      "step": 200,
+      "mse": 0.0030628936365246773,
+      "psnr_db": 25.138680844446387
+    }
+  ],
+  "first_layer_gradient_norm_at_step_1": 0.29189884662628174,
+  "first_layer_weight_change_norm_at_step_1": 0.023234842345118523,
+  "checkpoint_reload_verified": true,
+  "elapsed_seconds": 16.284730167000816
+}

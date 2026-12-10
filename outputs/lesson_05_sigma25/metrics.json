@@ -1,0 +1,176 @@
+{
+  "scope": "short natural-image baseline, not full paper reproduction",
+  "noisy_val_mean_psnr_db": 20.167930727023343,
+  "initial_model_val_mean_psnr_db": 20.16372770947433,
+  "best_val_mean_psnr_db": 26.829604237435667,
+  "best_epoch": 20,
+  "latest_val_mean_psnr_db": 26.829604237435667,
+  "latest_epoch": 20,
+  "training_steps": 900,
+  "elapsed_seconds": 127.44547958299881,
+  "checkpoint_reload_verified": true,
+  "test_images_evaluated": 0,
+  "metric_protocol": "mean of per-image PSNR; raw float64 errors; peak=1; no clipping, quantization or border crop",
+  "best_model_per_image": [
+    {
+      "path": "data/raw/train400/test_003.png",
+      "psnr_db": 26.264602801155895
+    },
+    {
+      "path": "data/raw/train400/test_010.png",
+      "psnr_db": 26.602223002574146
+    },
+    {
+      "path": "data/raw/train400/test_011.png",
+      "psnr_db": 26.682780830633877
+    },
+    {
+      "path": "data/raw/train400/test_025.png",
+      "psnr_db": 23.837725099290115
+    },
+    {
+      "path": "data/raw/train400/test_029.png",
+      "psnr_db": 31.617125023973326
+    },
+    {
+      "path": "data/raw/train400/test_052.png",
+      "psnr_db": 28.36531913727706
+    },
+    {
+      "path": "data/raw/train400/test_054.png",
+      "psnr_db": 26.74778583796053
+    },
+    {
+      "path": "data/raw/train400/test_064.png",
+      "psnr_db": 30.15382304459424
+    },
+    {
+      "path": "data/raw/train400/test_066.png",
+      "psnr_db": 26.49190070217074
+    },
+    {
+      "path": "data/raw/train400/test_076.png",
+      "psnr_db": 30.287497286829186
+    },
+    {
+      "path": "data/raw/train400/test_093.png",
+      "psnr_db": 28.51782803199574
+    },
+    {
+      "path": "data/raw/train400/test_117.png",
+      "psnr_db": 24.247105031005795
+    },
+    {
+      "path": "data/raw/train400/test_121.png",
+      "psnr_db": 26.930440308951834
+    },
+    {
+      "path": "data/raw/train400/test_139.png",
+      "psnr_db": 24.321261937943717
+    },
+    {
+      "path": "data/raw/train400/test_142.png",
+      "psnr_db": 26.432016532787088
+    },
+    {
+      "path": "data/raw/train400/test_144.png",
+      "psnr_db": 25.054010087044823
+    },
+    {
+      "path": "data/raw/train400/test_167.png",
+      "psnr_db": 29.8144585209671
+    },
+    {
+      "path": "data/raw/train400/test_170.png",
+      "psnr_db": 26.65687912573569
+    },
+    {
+      "path": "data/raw/train400/test_174.png",
+      "psnr_db": 31.719132232156074
+    },
+    {
+      "path": "data/raw/train400/test_176.png",
+      "psnr_db": 26.048054780841685
+    },
+    {
+      "path": "data/raw/train400/test_180.png",
+      "psnr_db": 24.777167409201798
+    },
+    {
+      "path": "data/raw/train400/test_184.png",
+      "psnr_db": 27.628205976819533
+    },
+    {
+      "path": "data/raw/train400/test_242.png",
+      "psnr_db": 26.684018489046977
+    },
+    {
+      "path": "data/raw/train400/test_272.png",
+      "psnr_db": 24.380075222888856
+    },
+    {
+      "path": "data/raw/train400/test_293.png",
+      "psnr_db": 29.069316665549888
+    },
+    {
+      "path": "data/raw/train400/test_297.png",
+      "psnr_db": 26.731168742159326
+    },
+    {
+      "path": "data/raw/train400/test_298.png",
+      "psnr_db": 26.70312436689597
+    },
+    {
+      "path": "data/raw/train400/test_306.png",
+      "psnr_db": 27.702415693024793
+    },
+    {
+      "path": "data/raw/train400/test_309.png",
+      "psnr_db": 26.475234413005666
+    },
+    {
+      "path": "data/raw/train400/test_311.png",
+      "psnr_db": 25.659333988598224
+    },
+    {
+      "path": "data/raw/train400/test_313.png",
+      "psnr_db": 29.265262723637836
+    },
+    {
+      "path": "data/raw/train400/test_318.png",
+      "psnr_db": 27.170194562406355
+    },
+    {
+      "path": "data/raw/train400/test_322.png",
+      "psnr_db": 23.38831129710027
+    },
+    {
+      "path": "data/raw/train400/test_323.png",
+      "psnr_db": 26.251350355938644
+    },
+    {
+      "path": "data/raw/train400/test_325.png",
+      "psnr_db": 25.86327625006541
+    },
+    {
+      "path": "data/raw/train400/test_344.png",
+      "psnr_db": 24.815796380425105
+    },
+    {
+      "path": "data/raw/train400/test_347.png",
+      "psnr_db": 26.223575305505683
+    },
+    {
+      "path": "data/raw/train400/test_352.png",
+      "psnr_db": 27.40253414306207
+    },
+    {
+      "path": "data/raw/train400/test_378.png",
+      "psnr_db": 26.98364195213607
+    },
+    {
+      "path": "data/raw/train400/test_400.png",
+      "psnr_db": 23.218196204069418
+    }
+  ]
+}

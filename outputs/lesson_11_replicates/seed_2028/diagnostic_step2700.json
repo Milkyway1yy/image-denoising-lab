@@ -1,0 +1,16 @@
+{
+  "all_state_finite": {
+    "fixed": true,
+    "mixed": true
+  },
+  "history": {
+    "epoch": 60,
+    "step": 2700,
+    "learning_rate": 0.001,
+    "fixed_train_mse": 0.0018849198279591898,
+    "mixed_train_mse": 0.003078354214732018,
+    "fixed_val25": 27.424321483050278,
+    "mixed_val25": 25.22535989226281
+  },
+  "cause": "not determined"
+}

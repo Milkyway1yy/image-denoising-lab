@@ -1,0 +1,104 @@
+{
+  "config": {
+    "epochs": 200,
+    "batch_size": 8,
+    "patch_size": 40,
+    "lr": 0.001,
+    "milestones": [
+      120,
+      160
+    ],
+    "gamma": 0.5,
+    "threads_per_process": 2,
+    "steps": 9000,
+    "save_every": 5,
+    "validate_every": 20
+  },
+  "seed_bundles": {
+    "2026": {
+      "model": 2026,
+      "data": 1234,
+      "loader": 2026,
+      "sigma": 707
+    },
+    "2027": {
+      "model": 2027,
+      "data": 1235,
+      "loader": 2027,
+      "sigma": 708
+    },
+    "2028": {
+      "model": 2028,
+      "data": 1236,
+      "loader": 2028,
+      "sigma": 709
+    }
+  },
+  "discovery_seed": 2026,
+  "prospective_replication_seeds": [
+    2027,
+    2028
+  ],
+  "checkpoint_selection": "final step9000 for every model; no test-driven selection",
+  "training_pairing": "one shared clean patch and Gaussian epsilon per batch; independent optimizers",
+  "bn_calibration": "same lesson10 implementation; train only; 200 batches of32; data8926 loader8927 sigma8928",
+  "validation": {
+    "split": "same40",
+    "noise_seed": 1234,
+    "sigmas": [
+      0,
+      5,
+      10,
+      15,
+      25,
+      35,
+      50,
+      75
+    ]
+  },
+  "held_out_test": {
+    "source": "https://github.com/cszn/DnCNN/tree/master/testsets/BSD68",
+    "expected_images": 68,
+    "noise_seed": 1234,
+    "sigmas": [
+      0,
+      5,
+      10,
+      15,
+      25,
+      35,
+      50,
+      75
+    ],
+    "noise_key": "SHA256(f'1234:bsd68:{relative_path}') first8 little modulo2**63",
+    "no_test_tuning": true
+  },
+  "evaluation_methods": [
+    "input",
+    "gaussian_spatial_sigma1_radius2_reflect",
+    "fixed_raw",
+    "fixed_cal",
+    "mixed_raw",
+    "mixed_cal"
+  ],
+  "metrics": "raw float64 full-image per-image PSNR peak1; SSIM same lesson08; no clip or quantization",
+  "aggregation": "mean and sample SD(ddof=1) across three per-seed dataset means; paired deltas; two new seeds shown separately; no significance claim",
+  "noise_repeats": 1,
+  "shared_noise_across_seeds_methods_and_scaled_across_sigmas": true,
+  "qualitative": "first BSD68 image in lexical filename order; center96 crop; sigmas5,25,75; seed2027 fixed before evaluation",
+  "manifest_sha256": "e950cc7ced5066ea4fdad3466db6697b07c092609370c11c1db22d26ce242b6c",
+  "source_sha256": {
+    "lesson_03_train.py": "76468ddbc1457fea4a55f6533034f54b1d042c5c856fcbb34543b858e20a1720",
+    "lesson_04_data.py": "ef9261c5e07d944ee48737b54a510143476369290bed987f0a96cb5e6c56c657",
+    "lesson_05_baseline.py": "5fef36bb9d7569e4bbd1bb6314c32b26e315faf5c81457e671491dd1ce2cd12e",
+    "lesson_08_final_test.py": "3b9789d35a04bf8f075d4af7447aa9997b8a8ca89bee5895fe155bc7c5534cae",
+    "lesson_09_long_training.py": "6b65601606a26c526161df78e4138a7ce23361c779e49183394b1241d216db08",
+    "lesson_10_bn_calibration.py": "c08b596bf480f69cf2799277b0cfda9c60f55901d7b1011fc5f61fb0570f433d",
+    "lesson_11_replicates.py": "d9e4ae781418a0cb8e2ee696eb5c02a71f09faded3e024fbfa6a4af2f7614df9"
+  },
+  "discovery_weights_sha256": {
+    "raw": "2db38c73592964a3b2e8041a08d6a9e18be010ca41dff744870d32fb1064fa2f",
+    "cal": "83a967551acb4b0eeae556f583cb33b08f4c272595c990dcfa2b6e410a506ff1"
+  },
+  "torch_version": "2.14.1"
+}

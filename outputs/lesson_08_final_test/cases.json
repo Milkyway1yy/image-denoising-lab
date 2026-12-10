@@ -1,0 +1,50 @@
+[
+  {
+    "name": "preset_sigma25",
+    "path": "data/raw/set12/01.png",
+    "sigma": 25,
+    "selection_rule": "preset first test image",
+    "crop_xyxy": [
+      80,
+      80,
+      176,
+      176
+    ]
+  },
+  {
+    "name": "failure_weak_noise",
+    "path": "data/raw/set12/09.png",
+    "sigma": 5,
+    "selection_rule": "largest mixed-model PSNR harm vs input at sigma5",
+    "crop_xyxy": [
+      208,
+      208,
+      304,
+      304
+    ]
+  },
+  {
+    "name": "failure_sigma25_tradeoff",
+    "path": "data/raw/set12/08.png",
+    "sigma": 25,
+    "selection_rule": "largest mixed-model PSNR deficit vs fixed at sigma25",
+    "crop_xyxy": [
+      208,
+      208,
+      304,
+      304
+    ]
+  },
+  {
+    "name": "failure_out_of_range",
+    "path": "data/raw/set12/06.png",
+    "sigma": 75,
+    "selection_rule": "lowest mixed PSNR at sigma75",
+    "crop_xyxy": [
+      80,
+      80,
+      176,
+      176
+    ]
+  }
+]

@@ -1,60 +1,46 @@
-# Image Denoising Lab
+# DnCNN Robustness Lab
 
-**从噪声到结构 · A reproducible residual-learning experiment**
+**固定噪声、盲去噪与 BatchNorm 重估：自然图像上的配对复验**
 
-基于 D2L 中文 v2 知识的灰度图像去噪学习项目。比较原始噪声、3×3 均值滤波和小型 DnCNN 风格残差网络。
+基于本人 DnCNN 学习与复验项目整理。完整课程与运行步骤见 [学习指南](LEARNING_GUIDE.md)。
 
-![Comparison](results/comparison.png)
+## 研究问题
 
-每行一张测试图，四列依次为：干净图 / 带噪图 / 均值滤波 / 神经网络。显示值裁剪到 [0,1]。
+固定 σ=25 的模型面对较轻/较重噪声会怎样？混合噪声训练是否改善泛化？只重估 BN 统计量的增益能否在新种子上重复？
 
-## 运行
+## 已有实验证据（本次重新核验）
 
-本机已经用 Python 3.9.6 / PyTorch 1.12.0 验证。已有 D2L 环境可直接使用；独立安装时执行：
+17 层、64 通道 DnCNN；自然图像训练；固定与混合噪声使用配对初始化和训练批次；三个训练种子，其中 2026 为发现组，2027/2028 为新增复验。每个新增模型 9000 步、72000 个 patch，BN 重估 200 批且不做梯度更新。40 张验证图、68 张 BSD68 测试图。
+
+| BSD68 噪声 σ | 固定模型 PSNR | 混合模型 PSNR | 混合 + BN重估 PSNR |
+|---|---:|---:|---:|
+| 15 | 29.01 ± 0.18 | 30.44 ± 0.27 | 30.69 ± 0.09 |
+| 25 | 28.52 ± 0.19 | 28.16 ± 0.16 | 28.29 ± 0.11 |
+| 50 | 17.11 ± 0.51 | 24.73 ± 0.21 | 24.87 ± 0.20 |
+| 75 | 12.60 ± 0.55 | 20.53 ± 0.67 | 20.68 ± 0.71 |
+
+± 为三组数据集均值的样本标准差，不是置信区间。σ=75 超出训练范围。原始浮点输出不截断、不量化，不能直接与不同指标协议的论文数字比较。
+
+结果显示混合训练扩大可用噪声范围，同时牺牲部分 σ=25 表现。BN 重估不是总能提高指标：σ=5 的两个新种子增益分别约 -0.03 和 +2.70 dB。
+
+![Validation curves](outputs/lesson_11_replicates/training_validation_curves.png)
+
+## 代码审查入口
+
+1. [配对训练与复验](lesson_11_replicates.py)
+2. [独立测试与指标](evaluate_replicates.py)
+3. [结果完整性核验](verify_replication_outputs.py)
+4. [完整报告与逐图记录索引](REPLICATION_REPORT.md)
+5. [来源与限制](PROVENANCE.md)
+
+在兼容 requirements.txt 的环境中：
 
 ```sh
-python3.9 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-python -m unittest -v
+python verify_public_results.py
 ```
 
-这是匹配旧版 D2L 的参考环境，不宣称支持任意新版 Python。数据在本地生成，无需联网下载；模型权重不提交 Git，运行训练命令即可生成。
+本地已通过 15552 条记录的指标重算、分组均值、跨种子 SD、示例数组与封存权重校验。这是已有研究的核验，不是本次重新完成三组训练。
 
-```sh
-python experiment.py --epochs 15
-python experiment.py --predict your_image.png --checkpoint results/model.pt --output prediction
-```
+完整训练与数据准备步骤见 [学习指南](LEARNING_GUIDE.md)。仓库保留源代码、数据来源清单、训练日志、逐图CSV、汇总结果与图表；不含环境、原始图片、模型权重与NPZ数组。图片来自原实验的可视化，来源见数据清单，代码许可不覆盖第三方数据。
 
-预测支持灰度或彩色输入（统一转灰度），输出 denoised.png。演示网络在合成图形上训练，对真实照片效果没有保证。
-
-## 实测结果
-
-| Noise σ | Method | PSNR ↑ | SSIM ↑ |
-|---|---|---:|---:|
-| 15 | noisy | 24.74 | 0.742 |
-| 15 | mean_filter | 21.34 | 0.755 |
-| 15 | dncnn_small | 28.62 | 0.892 |
-| 25 | noisy | 20.47 | 0.630 |
-| 25 | mean_filter | 20.89 | 0.698 |
-| 25 | dncnn_small | 26.28 | 0.843 |
-| 50 | noisy | 15.00 | 0.446 |
-| 50 | mean_filter | 19.30 | 0.586 |
-| 50 | dncnn_small | 19.34 | 0.601 |
-
-## 实验设计与局限
-
-- 训练/验证/测试分别为 256/32/64 张独立随机生成的 32×32 几何图形，随机种子 1/2/3。
-- 模型是 5 层、24 通道、无 BatchNorm 的简化残差网络，预测噪声后从输入中减去；不是论文原版 DnCNN 的完整复现。
-- 训练噪声 σ=25/255，15 epochs，Adam，按验证集 MSE 选择权重；测试集只在训练后评估。
-- 所有方法使用相同的测试噪声。PSNR 先逐图计算后取平均；SSIM 使用 7×7 均匀窗口，不等同于所有库的默认实现。
-- σ=50 时优势明显缩小，展示噪声分布变化带来的泛化问题。没有多随机种子重复实验或真实图片基准。
-
-原始记录：[metrics.json](results/metrics.json)。学习路线：[LEARNING.md](LEARNING.md)。
-
-## 参考
-
-- [D2L 中文 v2](https://zh-v2.d2l.ai/)
-- [DnCNN paper](https://arxiv.org/abs/1608.03981)
-
-代码为 AI 辅助实现的教学版本，MIT 许可；所有示例图形由本项目生成。
+`verify_public_results.py` 可直接验证公开CSV与汇总统计；`verify_replication_outputs.py` 为完整本地审计，需要训练生成的权重及NPZ。公开版本不宣称仅凭CSV能验证训练过程真实性。

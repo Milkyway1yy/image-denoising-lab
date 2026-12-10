@@ -1,0 +1,447 @@
+{
+  "summary": [
+    {
+      "sigma": 0,
+      "input": {
+        "psnr_db": null,
+        "ssim": 1.0
+      },
+      "gaussian": {
+        "psnr_db": 26.74148681208904,
+        "ssim": 0.8192838920407552
+      },
+      "raw_fixed": {
+        "psnr_db": 28.775133646072653,
+        "ssim": 0.7937772618807366,
+        "absolute_mean_error": 0.0008276687413321111,
+        "squared_bias_fraction_of_mse": 0.0017270347092718636
+      },
+      "raw_mixed": {
+        "psnr_db": 25.3160594097525,
+        "ssim": 0.9579804559723293,
+        "absolute_mean_error": 0.04448957762349739,
+        "squared_bias_fraction_of_mse": 0.592131486001532
+      },
+      "cal_fixed": {
+        "psnr_db": 29.22712343040921,
+        "ssim": 0.817443681222484,
+        "absolute_mean_error": 0.001005579119982244,
+        "squared_bias_fraction_of_mse": 0.002490740178242328
+      },
+      "cal_mixed": {
+        "psnr_db": 35.4933751225574,
+        "ssim": 0.9864329752020428,
+        "absolute_mean_error": 0.009277603695986694,
+        "squared_bias_fraction_of_mse": 0.3035084290607658
+      },
+      "fixed_calibration_gain_db": 0.4519897843365577,
+      "fixed_improved_images": 40,
+      "fixed_better_than_input_images": 0,
+      "mixed_calibration_gain_db": 10.177315712804901,
+      "mixed_improved_images": 40,
+      "mixed_better_than_input_images": 0
+    },
+    {
+      "sigma": 5,
+      "input": {
+        "psnr_db": 34.1473306568909,
+        "ssim": 0.8952011802961677
+      },
+      "gaussian": {
+        "psnr_db": 26.624555820910416,
+        "ssim": 0.8110245694524675
+      },
+      "raw_fixed": {
+        "psnr_db": 28.771146719843056,
+        "ssim": 0.7942014027065666,
+        "absolute_mean_error": 0.0008380889362802176,
+        "squared_bias_fraction_of_mse": 0.0015791155220948485
+      },
+      "raw_mixed": {
+        "psnr_db": 27.882921490309343,
+        "ssim": 0.9401465427153951,
+        "absolute_mean_error": 0.027287874145164454,
+        "squared_bias_fraction_of_mse": 0.3911602656699148
+      },
+      "cal_fixed": {
+        "psnr_db": 29.17261367592248,
+        "ssim": 0.8147355545059568,
+        "absolute_mean_error": 0.0010229899048231066,
+        "squared_bias_fraction_of_mse": 0.0023231531179956
+      },
+      "cal_mixed": {
+        "psnr_db": 34.53790224671096,
+        "ssim": 0.9570300229648205,
+        "absolute_mean_error": 0.00572463109285722,
+        "squared_bias_fraction_of_mse": 0.1040560617246025
+      },
+      "fixed_calibration_gain_db": 0.4014669560794246,
+      "fixed_improved_images": 40,
+      "fixed_better_than_input_images": 3,
+      "mixed_calibration_gain_db": 6.654980756401621,
+      "mixed_improved_images": 40,
+      "mixed_better_than_input_images": 20
+    },
+    {
+      "sigma": 10,
+      "input": {
+        "psnr_db": 28.126730737031558,
+        "ssim": 0.7327826137353616
+      },
+      "gaussian": {
+        "psnr_db": 26.327073442857557,
+        "ssim": 0.7883239376039194
+      },
+      "raw_fixed": {
+        "psnr_db": 28.79321898875237,
+        "ssim": 0.7989498800681992,
+        "absolute_mean_error": 0.0008662482399208165,
+        "squared_bias_fraction_of_mse": 0.0014692035826336842
+      },
+      "raw_mixed": {
+        "psnr_db": 30.524251710379822,
+        "ssim": 0.9129092631364845,
+        "absolute_mean_error": 0.009754475049489647,
+        "squared_bias_fraction_of_mse": 0.10673180584030098
+      },
+      "cal_fixed": {
+        "psnr_db": 29.12689251241444,
+        "ssim": 0.8153889849179787,
+        "absolute_mean_error": 0.0010442312548474557,
+        "squared_bias_fraction_of_mse": 0.002107155665554563
+      },
+      "cal_mixed": {
+        "psnr_db": 32.2446969755034,
+        "ssim": 0.9164985581505466,
+        "absolute_mean_error": 0.002928897181577095,
+        "squared_bias_fraction_of_mse": 0.01767269827088063
+      },
+      "fixed_calibration_gain_db": 0.33367352366207115,
+      "fixed_improved_images": 40,
+      "fixed_better_than_input_images": 22,
+      "mixed_calibration_gain_db": 1.7204452651235798,
+      "mixed_improved_images": 40,
+      "mixed_better_than_input_images": 39
+    },
+    {
+      "sigma": 15,
+      "input": {
+        "psnr_db": 24.604905810339403,
+        "ssim": 0.6044444998671666
+      },
+      "gaussian": {
+        "psnr_db": 25.91931231412466,
+        "ssim": 0.7555777768027053
+      },
+      "raw_fixed": {
+        "psnr_db": 28.808347058045786,
+        "ssim": 0.8079635430806918,
+        "absolute_mean_error": 0.0009111698909492353,
+        "squared_bias_fraction_of_mse": 0.0013254891055594624
+      },
+      "raw_mixed": {
+        "psnr_db": 30.00964687615031,
+        "ssim": 0.8743928315501357,
+        "absolute_mean_error": 0.004133663014840963,
+        "squared_bias_fraction_of_mse": 0.020232485060354542
+      },
+      "cal_fixed": {
+        "psnr_db": 29.058725479882025,
+        "ssim": 0.8199028989250401,
+        "absolute_mean_error": 0.001068381380615684,
+        "squared_bias_fraction_of_mse": 0.0018483574957411423
+      },
+      "cal_mixed": {
+        "psnr_db": 30.22025261488331,
+        "ssim": 0.8742515818237878,
+        "absolute_mean_error": 0.0026157400818366664,
+        "squared_bias_fraction_of_mse": 0.009006912468449091
+      },
+      "fixed_calibration_gain_db": 0.2503784218362384,
+      "fixed_improved_images": 39,
+      "fixed_better_than_input_images": 39,
+      "mixed_calibration_gain_db": 0.21060573873300115,
+      "mixed_improved_images": 35,
+      "mixed_better_than_input_images": 40
+    },
+    {
+      "sigma": 25,
+      "input": {
+        "psnr_db": 20.167930727023343,
+        "ssim": 0.4335934405690443
+      },
+      "gaussian": {
+        "psnr_db": 24.93869185627387,
+        "ssim": 0.677381791956987
+      },
+      "raw_fixed": {
+        "psnr_db": 28.043209047041124,
+        "ssim": 0.8158920193746519,
+        "absolute_mean_error": 0.0011388597190178887,
+        "squared_bias_fraction_of_mse": 0.0012094464093005725
+      },
+      "raw_mixed": {
+        "psnr_db": 27.670430479532662,
+        "ssim": 0.796556336291516,
+        "absolute_mean_error": 0.0030202222676844587,
+        "squared_bias_fraction_of_mse": 0.006678296007876576
+      },
+      "cal_fixed": {
+        "psnr_db": 27.978670455475992,
+        "ssim": 0.8118246628308935,
+        "absolute_mean_error": 0.0012313178255390534,
+        "squared_bias_fraction_of_mse": 0.0013363030622867294
+      },
+      "cal_mixed": {
+        "psnr_db": 27.672767618389912,
+        "ssim": 0.7954239420036474,
+        "absolute_mean_error": 0.00296757892032483,
+        "squared_bias_fraction_of_mse": 0.006530589836919523
+      },
+      "fixed_calibration_gain_db": -0.06453859156513175,
+      "fixed_improved_images": 8,
+      "fixed_better_than_input_images": 40,
+      "mixed_calibration_gain_db": 0.002337138857249954,
+      "mixed_improved_images": 17,
+      "mixed_better_than_input_images": 40
+    },
+    {
+      "sigma": 35,
+      "input": {
+        "psnr_db": 17.24536973225764,
+        "ssim": 0.3267212297329669
+      },
+      "gaussian": {
+        "psnr_db": 23.879121265362407,
+        "ssim": 0.5998343112287057
+      },
+      "raw_fixed": {
+        "psnr_db": 22.615048325494712,
+        "ssim": 0.5336971615671426,
+        "absolute_mean_error": 0.0012851613374980472,
+        "squared_bias_fraction_of_mse": 0.00046750442493669097
+      },
+      "raw_mixed": {
+        "psnr_db": 26.03728869779235,
+        "ssim": 0.727427541565154,
+        "absolute_mean_error": 0.0032073256916190993,
+        "squared_bias_fraction_of_mse": 0.005235022238963915
+      },
+      "cal_fixed": {
+        "psnr_db": 22.34382578747482,
+        "ssim": 0.5197462591205694,
+        "absolute_mean_error": 0.0012970409538268282,
+        "squared_bias_fraction_of_mse": 0.0004298192835697265
+      },
+      "cal_mixed": {
+        "psnr_db": 26.0580771483015,
+        "ssim": 0.7276481385493871,
+        "absolute_mean_error": 0.003226835356105441,
+        "squared_bias_fraction_of_mse": 0.0053530437321881
+      },
+      "fixed_calibration_gain_db": -0.2712225380198916,
+      "fixed_improved_images": 0,
+      "fixed_better_than_input_images": 40,
+      "mixed_calibration_gain_db": 0.020788450509151346,
+      "mixed_improved_images": 29,
+      "mixed_better_than_input_images": 40
+    },
+    {
+      "sigma": 50,
+      "input": {
+        "psnr_db": 14.147330814064537,
+        "ssim": 0.22644984510711005
+      },
+      "gaussian": {
+        "psnr_db": 22.314637976201197,
+        "ssim": 0.5004935377302375
+      },
+      "raw_fixed": {
+        "psnr_db": 16.845689839953753,
+        "ssim": 0.3009411961872175,
+        "absolute_mean_error": 0.0014913867689881695,
+        "squared_bias_fraction_of_mse": 0.00015389971734751343
+      },
+      "raw_mixed": {
+        "psnr_db": 24.135326929862337,
+        "ssim": 0.6270123390456763,
+        "absolute_mean_error": 0.003417359560084915,
+        "squared_bias_fraction_of_mse": 0.003746983809014088
+      },
+      "cal_fixed": {
+        "psnr_db": 16.735809993837734,
+        "ssim": 0.2979088131913668,
+        "absolute_mean_error": 0.0015019445839643596,
+        "squared_bias_fraction_of_mse": 0.00015002858265615826
+      },
+      "cal_mixed": {
+        "psnr_db": 24.20578618653646,
+        "ssim": 0.6309808052909612,
+        "absolute_mean_error": 0.0034836355194041253,
+        "squared_bias_fraction_of_mse": 0.003980023794556119
+      },
+      "fixed_calibration_gain_db": -0.10987984611601931,
+      "fixed_improved_images": 0,
+      "fixed_better_than_input_images": 40,
+      "mixed_calibration_gain_db": 0.07045925667412334,
+      "mixed_improved_images": 34,
+      "mixed_better_than_input_images": 40
+    },
+    {
+      "sigma": 75,
+      "input": {
+        "psnr_db": 10.62550541214475,
+        "ssim": 0.13588712346005855
+      },
+      "gaussian": {
+        "psnr_db": 19.97936354022047,
+        "ssim": 0.37983105794121175
+      },
+      "raw_fixed": {
+        "psnr_db": 12.273400716590256,
+        "ssim": 0.16855180020463012,
+        "absolute_mean_error": 0.002232767559189619,
+        "squared_bias_fraction_of_mse": 0.00011525043090025537
+      },
+      "raw_mixed": {
+        "psnr_db": 20.520376278551016,
+        "ssim": 0.4178408009278661,
+        "absolute_mean_error": 0.003729270314446178,
+        "squared_bias_fraction_of_mse": 0.0019331985882422437
+      },
+      "cal_fixed": {
+        "psnr_db": 12.245787927192042,
+        "ssim": 0.1680870643557899,
+        "absolute_mean_error": 0.0022531447151083774,
+        "squared_bias_fraction_of_mse": 0.00011590915805210318
+      },
+      "cal_mixed": {
+        "psnr_db": 20.68825017608656,
+        "ssim": 0.4256914757242617,
+        "absolute_mean_error": 0.0038643575779343437,
+        "squared_bias_fraction_of_mse": 0.0021494200404048825
+      },
+      "fixed_calibration_gain_db": -0.027612789398213877,
+      "fixed_improved_images": 0,
+      "fixed_better_than_input_images": 40,
+      "mixed_calibration_gain_db": 0.16787389753554294,
+      "mixed_improved_images": 40,
+      "mixed_better_than_input_images": 40
+    }
+  ],
+  "raw_results_reproduced": true,
+  "model_states_unchanged_during_eval": true,
+  "source_weights_unchanged": true,
+  "parameters_identical_before_after_calibration": true,
+  "test_images_read": 0,
+  "gradient_updates": 0,
+  "rows": 1280,
+  "audit": {
+    "parameter_hashes_unchanged": {
+      "fixed": "0e21345413ee0c0c52de5c9674288c5a5d6c551fcb20fe5f8449efd8914973be",
+      "mixed": "5474f6662dcd339e88f2b5fd80054020bc34a85197f25e628f581e2f6d8cabc8"
+    },
+    "changed_buffers": {
+      "fixed": [
+        "layers.3.running_mean",
+        "layers.3.running_var",
+        "layers.3.num_batches_tracked",
+        "layers.6.running_mean",
+        "layers.6.running_var",
+        "layers.6.num_batches_tracked",
+        "layers.9.running_mean",
+        "layers.9.running_var",
+        "layers.9.num_batches_tracked",
+        "layers.12.running_mean",
+        "layers.12.running_var",
+        "layers.12.num_batches_tracked",
+        "layers.15.running_mean",
+        "layers.15.running_var",
+        "layers.15.num_batches_tracked",
+        "layers.18.running_mean",
+        "layers.18.running_var",
+        "layers.18.num_batches_tracked",
+        "layers.21.running_mean",
+        "layers.21.running_var",
+        "layers.21.num_batches_tracked",
+        "layers.24.running_mean",
+        "layers.24.running_var",
+        "layers.24.num_batches_tracked",
+        "layers.27.running_mean",
+        "layers.27.running_var",
+        "layers.27.num_batches_tracked",
+        "layers.30.running_mean",
+        "layers.30.running_var",
+        "layers.30.num_batches_tracked",
+        "layers.33.running_mean",
+        "layers.33.running_var",
+        "layers.33.num_batches_tracked",
+        "layers.36.running_mean",
+        "layers.36.running_var",
+        "layers.36.num_batches_tracked",
+        "layers.39.running_mean",
+        "layers.39.running_var",
+        "layers.39.num_batches_tracked",
+        "layers.42.running_mean",
+        "layers.42.running_var",
+        "layers.42.num_batches_tracked",
+        "layers.45.running_mean",
+        "layers.45.running_var",
+        "layers.45.num_batches_tracked"
+      ],
+      "mixed": [
+        "layers.3.running_mean",
+        "layers.3.running_var",
+        "layers.3.num_batches_tracked",
+        "layers.6.running_mean",
+        "layers.6.running_var",
+        "layers.6.num_batches_tracked",
+        "layers.9.running_mean",
+        "layers.9.running_var",
+        "layers.9.num_batches_tracked",
+        "layers.12.running_mean",
+        "layers.12.running_var",
+        "layers.12.num_batches_tracked",
+        "layers.15.running_mean",
+        "layers.15.running_var",
+        "layers.15.num_batches_tracked",
+        "layers.18.running_mean",
+        "layers.18.running_var",
+        "layers.18.num_batches_tracked",
+        "layers.21.running_mean",
+        "layers.21.running_var",
+        "layers.21.num_batches_tracked",
+        "layers.24.running_mean",
+        "layers.24.running_var",
+        "layers.24.num_batches_tracked",
+        "layers.27.running_mean",
+        "layers.27.running_var",
+        "layers.27.num_batches_tracked",
+        "layers.30.running_mean",
+        "layers.30.running_var",
+        "layers.30.num_batches_tracked",
+        "layers.33.running_mean",
+        "layers.33.running_var",
+        "layers.33.num_batches_tracked",
+        "layers.36.running_mean",
+        "layers.36.running_var",
+        "layers.36.num_batches_tracked",
+        "layers.39.running_mean",
+        "layers.39.running_var",
+        "layers.39.num_batches_tracked",
+        "layers.42.running_mean",
+        "layers.42.running_var",
+        "layers.42.num_batches_tracked",
+        "layers.45.running_mean",
+        "layers.45.running_var",
+        "layers.45.num_batches_tracked"
+      ]
+    },
+    "batches": 200,
+    "patches_per_model": 6400,
+    "gradient_updates": 0,
+    "validation_images_used_for_statistics": 0,
+    "test_images_read": 0,
+    "calibration_seconds": 106.06292550000217
+  }
+}

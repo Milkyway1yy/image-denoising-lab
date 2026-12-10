@@ -1,0 +1,16 @@
+{
+  "path": "data/raw/train400/test_010.png",
+  "validation_index": 1,
+  "crop_xyxy": [
+    108,
+    0,
+    172,
+    64
+  ],
+  "shown_sigmas": [
+    0,
+    5,
+    25,
+    50
+  ]
+}

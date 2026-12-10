@@ -1,0 +1,10 @@
+{
+  "path": "data/raw/train400/test_010.png",
+  "crop_xyxy": [
+    108,
+    0,
+    172,
+    64
+  ],
+  "selection": "same preset example as lessons06/07"
+}
