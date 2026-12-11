@@ -1,9 +1,9 @@
 .venv/
 __pycache__/
 .DS_Store
+runs/
+data/raw/
+model_zoo/
 *.pt
 *.pth
 *.npz
-*.npy
-data/raw/
-model_zoo/

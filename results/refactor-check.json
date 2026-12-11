@@ -1,0 +1,12 @@
+{
+  "same_seed": 42,
+  "parameters": 556097,
+  "model_outputs_bitwise_equal": true,
+  "input_shape": [
+    2,
+    1,
+    17,
+    21
+  ],
+  "scope": "architecture equivalence; not complete training-trajectory equivalence"
+}

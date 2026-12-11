@@ -1,46 +1,62 @@
-# DnCNN Robustness Lab
+# DnCNN: noise generalization and BatchNorm calibration
 
-**固定噪声、盲去噪与 BatchNorm 重估：自然图像上的配对复验**
+固定噪声训练、混合噪声训练与 BatchNorm 统计重估的对照实验。
 
-基于本人 DnCNN 学习与复验项目整理。完整课程与运行步骤见 [学习指南](LEARNING_GUIDE.md)。
+## 实验设置
 
-## 研究问题
+17 层 DnCNN，64 个特征通道，残差噪声预测。Train400 按原图固定划分为 360 张训练图和 40 张验证图；BSD68 用于最终评测。训练使用 40×40 patch、随机旋转和翻转。
 
-固定 σ=25 的模型面对较轻/较重噪声会怎样？混合噪声训练是否改善泛化？只重估 BN 统计量的增益能否在新种子上重复？
+固定组使用 σ=25，混合组每张 patch 的 σ 从 [0,50) 均匀采样。两组共享初始化、干净 patch 和标准高斯噪声，每个模型训练 9000 步。BN 重估仅使用训练图，共200个批次；不更新可学习参数。
 
-## 已有实验证据（本次重新核验）
+## 结果
 
-17 层、64 通道 DnCNN；自然图像训练；固定与混合噪声使用配对初始化和训练批次；三个训练种子，其中 2026 为发现组，2027/2028 为新增复验。每个新增模型 9000 步、72000 个 patch，BN 重估 200 批且不做梯度更新。40 张验证图、68 张 BSD68 测试图。
+三个训练种子上的 BSD68 平均 PSNR，单位 dB。± 为数据集均值在种子间的样本标准差。
 
-| BSD68 噪声 σ | 固定模型 PSNR | 混合模型 PSNR | 混合 + BN重估 PSNR |
+| σ | 固定训练 | 混合训练 | 混合训练 + BN重估 |
 |---|---:|---:|---:|
 | 15 | 29.01 ± 0.18 | 30.44 ± 0.27 | 30.69 ± 0.09 |
 | 25 | 28.52 ± 0.19 | 28.16 ± 0.16 | 28.29 ± 0.11 |
 | 50 | 17.11 ± 0.51 | 24.73 ± 0.21 | 24.87 ± 0.20 |
 | 75 | 12.60 ± 0.55 | 20.53 ± 0.67 | 20.68 ± 0.71 |
 
-± 为三组数据集均值的样本标准差，不是置信区间。σ=75 超出训练范围。原始浮点输出不截断、不量化，不能直接与不同指标协议的论文数字比较。
+![Noise generalization](results/replication/replication_curves.png)
 
-结果显示混合训练扩大可用噪声范围，同时牺牲部分 σ=25 表现。BN 重估不是总能提高指标：σ=5 的两个新种子增益分别约 -0.03 和 +2.70 dB。
+混合训练扩大了可用噪声范围，但在 σ=25 上略低于专用模型。BN 重估的收益依赖训练种子：σ=5 时，两个新增种子的增益分别约为 -0.03 和 +2.70 dB，不能认为它总能改善结果。
 
-![Validation curves](outputs/lesson_11_replicates/training_validation_curves.png)
+σ=75 超出混合训练范围。PSNR/SSIM 在原始浮点输出上计算，不截断、不量化、不裁边，不能与采用其他协议的论文数字直接比较。
 
-## 代码审查入口
+## 代码
 
-1. [配对训练与复验](lesson_11_replicates.py)
-2. [独立测试与指标](evaluate_replicates.py)
-3. [结果完整性核验](verify_replication_outputs.py)
-4. [完整报告与逐图记录索引](REPLICATION_REPORT.md)
-5. [来源与限制](PROVENANCE.md)
+| 文件 | 功能 |
+|---|---|
+| `model.py` | DnCNN与残差恢复 |
+| `data.py` | patch采样、增强与固定评价噪声 |
+| `train.py` | 固定/混合噪声配对训练与断点恢复 |
+| `calibrate.py` | 训练数据上的BN统计重估 |
+| `evaluate.py` | BSD68逐图评测 |
+| `metrics.py` | PSNR与SSIM协议 |
+| `verify_results.py` | 已发布CSV与汇总统计核验 |
 
-在兼容 requirements.txt 的环境中：
+## 运行
 
 ```sh
-python verify_public_results.py
+pip install -r requirements.txt
+python verify_results.py
+python prepare_natural_data.py
+python prepare_bsd68.py
+python train.py --seed 2027 --out runs/seed-2027
+python calibrate.py --checkpoint runs/seed-2027/final_pair.pt --out runs/seed-2027/calibrated.pt
+python evaluate.py --raw runs/seed-2027/final_pair.pt --calibrated runs/seed-2027/calibrated.pt --out runs/seed-2027/evaluation
 ```
 
-本地已通过 15552 条记录的指标重算、分组均值、跨种子 SD、示例数组与封存权重校验。这是已有研究的核验，不是本次重新完成三组训练。
+训练使用最终9000步模型，不根据BSD68选择检查点。恢复训练追加 `--resume`。默认单数据加载进程，以保存并恢复采样器随机状态。
 
-完整训练与数据准备步骤见 [学习指南](LEARNING_GUIDE.md)。仓库保留源代码、数据来源清单、训练日志、逐图CSV、汇总结果与图表；不含环境、原始图片、模型权重与NPZ数组。图片来自原实验的可视化，来源见数据清单，代码许可不覆盖第三方数据。
+## 记录与限制
 
-`verify_public_results.py` 可直接验证公开CSV与汇总统计；`verify_replication_outputs.py` 为完整本地审计，需要训练生成的权重及NPZ。公开版本不宣称仅凭CSV能验证训练过程真实性。
+数值来自既有完整实验，本次对公开逐图记录重新核验。2026为发现组，2027和2028为后续复验；三组汇总只作描述，不作为显著性检验。
+
+本仓库将原课程结构整理为实验结构。模型和指标另有等价性检查；历史结果保持原样，不声称新入口已重新跑完全部历史实验。详情见 [实验记录](EXPERIMENTS.md)。
+
+只研究灰度加性高斯噪声，每图一个噪声场，不能外推到真实相机噪声。部分图像仍会退步，平均收益不等于逐图改善。
+
+参考：[DnCNN](https://arxiv.org/abs/1608.03981) · [作者代码与数据来源](https://github.com/cszn/DnCNN)

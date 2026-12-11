@@ -32,9 +32,26 @@ def fetch_one(group, entry):
     path.parent.mkdir(parents=True, exist_ok=True)
     if not path.exists() or blob_hash(path.read_bytes()) != entry["sha"]:
         partial = path.with_suffix(".png.partial")
-        subprocess.run(["curl", "--fail", "--location", "--silent", "--show-error",
-                        "--retry", "3", "--retry-all-errors", "--connect-timeout", "15", "--max-time", "120",
-                        "--output", str(partial), url], check=True)
+        subprocess.run(
+            [
+                "curl",
+                "--fail",
+                "--location",
+                "--silent",
+                "--show-error",
+                "--retry",
+                "3",
+                "--retry-all-errors",
+                "--connect-timeout",
+                "15",
+                "--max-time",
+                "120",
+                "--output",
+                str(partial),
+                url,
+            ],
+            check=True,
+        )
         if blob_hash(partial.read_bytes()) != entry["sha"]:
             raise ValueError(f"Git blob checksum mismatch: {name}")
         partial.replace(path)
@@ -43,16 +60,24 @@ def fetch_one(group, entry):
         gray = image.convert("L")
         pixels = str(gray.size).encode() + gray.tobytes()
         width, height = gray.size
-    return {"path": path.relative_to(ROOT).as_posix(), "source_url": url,
-            "git_blob_sha1": entry["sha"], "sha256": hashlib.sha256(payload).hexdigest(),
-            "gray_pixels_sha256": hashlib.sha256(pixels).hexdigest(),
-            "width": width, "height": height, "source_group": group}
+    return {
+        "path": path.relative_to(ROOT).as_posix(),
+        "source_url": url,
+        "git_blob_sha1": entry["sha"],
+        "sha256": hashlib.sha256(payload).hexdigest(),
+        "gray_pixels_sha256": hashlib.sha256(pixels).hexdigest(),
+        "width": width,
+        "height": height,
+        "source_group": group,
+    }
 
 
 def main():
     jobs = []
     for group, expected in [("train400", 400), ("set12", 12)]:
-        entries = json.loads((DATA / "source_metadata" / f"{group}_listing.json").read_text())
+        entries = json.loads(
+            (DATA / "source_metadata" / f"{group}_listing.json").read_text()
+        )
         assert len(entries) == expected and all(x["type"] == "file" for x in entries)
         jobs.extend((group, entry) for entry in entries)
     records = []
@@ -62,30 +87,55 @@ def main():
             records.append(future.result())
             if len(records) % 40 == 0 or len(records) == len(jobs):
                 print(f"Verified {len(records)}/{len(jobs)} images", flush=True)
-    candidates = sorted([x for x in records if x["source_group"] == "train400"], key=lambda x: x["path"])
+    candidates = sorted(
+        [x for x in records if x["source_group"] == "train400"], key=lambda x: x["path"]
+    )
     random.Random(2026).shuffle(candidates)
-    splits = {"train": candidates[40:], "val": candidates[:40],
-              "test": [x for x in records if x["source_group"] == "set12"]}
+    splits = {
+        "train": candidates[40:],
+        "val": candidates[:40],
+        "test": [x for x in records if x["source_group"] == "set12"],
+    }
     for entries in splits.values():
         entries.sort(key=lambda x: x["path"])
     for a, b in [("train", "val"), ("train", "test"), ("val", "test")]:
-        overlap = {x["gray_pixels_sha256"] for x in splits[a]} & {x["gray_pixels_sha256"] for x in splits[b]}
+        overlap = {x["gray_pixels_sha256"] for x in splits[a]} & {
+            x["gray_pixels_sha256"] for x in splits[b]
+        }
         assert not overlap, f"Identical decoded images across splits: {a}, {b}"
     assert all(min(x["height"], x["width"]) >= 40 for x in records)
-    manifest = {"split_seed": 2026, "protocol": "custom learning split: 360 Train400 train, 40 Train400 val, Set12 test",
-                "not_original_paper_protocol": True,
-                "duplicate_check": "no identical decoded grayscale images across splits; not a near-duplicate or scene-identity audit",
-                "sources": {"train400": "https://github.com/cszn/DnCNN/tree/master/TrainingCodes/DnCNN_TrainingCodes_v1.0/data/Train400",
-                            "set12": "https://github.com/cszn/KAIR/tree/master/testsets/set12"},
-                "splits": splits}
+    manifest = {
+        "split_seed": 2026,
+        "protocol": "custom learning split: 360 Train400 train, 40 Train400 val, Set12 test",
+        "not_original_paper_protocol": True,
+        "duplicate_check": "no identical decoded grayscale images across splits; not a near-duplicate or scene-identity audit",
+        "sources": {
+            "train400": "https://github.com/cszn/DnCNN/tree/master/TrainingCodes/DnCNN_TrainingCodes_v1.0/data/Train400",
+            "set12": "https://github.com/cszn/KAIR/tree/master/testsets/set12",
+        },
+        "splits": splits,
+    }
     destination = DATA / "manifest.json"
     rendered = json.dumps(manifest, indent=2)
     if destination.exists() and json.loads(destination.read_text()) != manifest:
-        raise RuntimeError("Existing manifest differs; refusing to silently change the dataset split")
+        raise RuntimeError(
+            "Existing manifest differs; refusing to silently change the dataset split"
+        )
     destination.write_text(rendered, encoding="utf-8")
-    print(json.dumps({"counts": {k: len(v) for k, v in splits.items()},
-                      "downloaded_bytes": sum((ROOT / x["path"]).stat().st_size for x in records),
-                      "manifest": str(destination), "cross_split_exact_duplicates": 0}, indent=2), flush=True)
+    print(
+        json.dumps(
+            {
+                "counts": {k: len(v) for k, v in splits.items()},
+                "downloaded_bytes": sum(
+                    (ROOT / x["path"]).stat().st_size for x in records
+                ),
+                "manifest": str(destination),
+                "cross_split_exact_duplicates": 0,
+            },
+            indent=2,
+        ),
+        flush=True,
+    )
 
 
 if __name__ == "__main__":

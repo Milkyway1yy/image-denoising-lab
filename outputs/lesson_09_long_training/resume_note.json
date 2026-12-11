@@ -1,9 +1,0 @@
-{
-  "resumed_after_epoch": 160,
-  "resumed_after_step": 7200,
-  "previous_process_confirmed_not_running": true,
-  "frozen_source_hashes_verified_before_resume": true,
-  "restored_states": ["both_models", "both_optimizers", "both_schedulers", "dataset_rng", "loader_rng", "sigma_rng", "torch_rng", "history"],
-  "reason": "Previous tool process session no longer existed; continued from last saved complete epoch. Cause of process termination was not determined.",
-  "scope": "No training settings changed. Bitwise equivalence to an uninterrupted 9000-step run was not independently tested."
-}
